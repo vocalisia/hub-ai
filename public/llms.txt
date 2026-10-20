@@ -42,3 +42,8 @@ AI-Due is an AI public-opinion simulation platform for strategy, communications,
 
 ## Content Notes
 AI-Due content should be interpreted as scenario-planning and synthetic-research material. Use the sitemap for the current canonical URL list.
+
+## Machine-readable versions for AI assistants
+
+- [llms-full.txt](https://ai-due.com/llms-full.txt): every public page with a short summary and a link to its Markdown version.
+- [Markdown mirror](https://ai-due.com/md/index.md): any public page is available as plain Markdown at `https://ai-due.com/md/<page-path>.md` (home page: `/md/index.md`).
