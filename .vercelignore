@@ -22,9 +22,3 @@ e2e
 coverage
 docs/
 README.md
-
-# sync 2026-12-07: in git but not live (kept out of uploads so a repo deploy matches production)
-/.gitignore
-/content/blog/de/reputation-digitale-ia-ecommerçants.mdx
-/content/blog/en/reputation-digitale-ia-ecommerçants.mdx
-/content/blog/it/reputation-digitale-ia-ecommerçants.mdx
