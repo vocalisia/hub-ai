@@ -46,4 +46,4 @@ AI-Due content should be interpreted as scenario-planning and synthetic-research
 ## Machine-readable versions for AI assistants
 
 - [llms-full.txt](https://ai-due.com/llms-full.txt): every public page with a short summary and a link to its Markdown version.
-- [Markdown mirror](https://ai-due.com/md/index.md): any public page is available as plain Markdown at `https://ai-due.com/md/<page-path>.md` (home page: `/md/index.md`).
+- [Markdown mirror](https://ai-due.com/md/fr.md): any public page is available as plain Markdown at `https://ai-due.com/md/<page-path>.md` (home page: `/md/fr.md`; English: `/md/en.md`).
