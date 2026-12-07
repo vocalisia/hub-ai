@@ -1,7 +1,7 @@
 'use client'
 import { motion } from 'framer-motion'
 import { useLocale } from 'next-intl'
-import Link from 'next/link'
+import Link from '@/components/CanonicalLink'
 
 const PREVIEW_POSTS = [
   {

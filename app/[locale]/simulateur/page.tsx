@@ -21,10 +21,12 @@ const SIMULATEUR_SEO: Record<string, { title: string; description: string }> = {
 }
 
 export async function generateMetadata({
-  params: { locale }
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }): Promise<Metadata> {
+  const { locale } = await nextParams;
+
   const seo = SIMULATEUR_SEO[locale] ?? SIMULATEUR_SEO.en
   const url = `https://ai-due.com/${locale}/simulateur`
 

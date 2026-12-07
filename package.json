@@ -5,31 +5,34 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "prebuild": "node scripts/seo-tag-guard.cjs"
+    "prebuild": "node scripts/seo-tag-guard.cjs && node scripts/test-sitemap-contract.cjs && node scripts/test-canonical-links.cjs"
   },
   "dependencies": {
     "@radix-ui/react-dialog": "^1.0.5",
-    "@react-three/drei": "^9.92.0",
-    "@react-three/fiber": "^8.15.0",
+    "@react-three/drei": "10.7.9",
+    "@react-three/fiber": "9.8.2",
     "framer-motion": "^11.0.0",
     "gray-matter": "^4.0.3",
-    "lucide-react": "^0.344.0",
-    "next": "14.2.35",
+    "lucide-react": "0.397.0",
+    "next": "15.5.28",
     "next-intl": "^3.11.0",
-    "react": "^18.2.0",
-    "react-dom": "^18.2.0",
+    "react": "19.2.9",
+    "react-dom": "19.2.9",
     "react-markdown": "^9.0.1",
+    "remark-gfm": "4.0.1",
     "sharp": "^0.33.0",
     "tailwindcss": "^3.4.0",
-    "three": "^0.160.0",
+    "three": "0.160.1",
     "typescript": "^5.3.0",
-    "zod": "^3.22.0"
+    "zod": "^3.22.0",
+    "@dimforge/rapier3d-compat": "0.12.0"
   },
   "devDependencies": {
     "@types/node": "20.0.0",
-    "@types/react": "18.3.0",
+    "@types/react": "19.2.18",
     "autoprefixer": "10.4.0",
     "pdfkit": "^0.18.0",
-    "postcss": "8.4.0"
+    "postcss": "8.4.0",
+    "@types/react-dom": "19.2.7"
   }
 }

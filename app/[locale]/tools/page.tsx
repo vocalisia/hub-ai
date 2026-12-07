@@ -4,10 +4,12 @@ import Link from 'next/link'
 export const dynamic = 'force-dynamic'
 
 export async function generateMetadata({
-  params: { locale }
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }): Promise<Metadata> {
+  const { locale } = await nextParams;
+
   const canonicalUrl = 'https://ai-due.com/fr/tools'
 
   return {
@@ -141,10 +143,12 @@ const EXTERNAL_TOOLS = [
 ]
 
 export default async function ToolsPage({
-  params: { locale }
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }) {
+  const { locale } = await nextParams;
+
   return (
     <main className="min-h-screen bg-[#030014] relative">
       <div className="absolute inset-0 pointer-events-none overflow-hidden">

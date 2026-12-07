@@ -30,10 +30,12 @@ const SwarmCTA = dynamic(() => import('@/components/SwarmCTA'), {
 
 // Per-page metadata override — allows page-specific title/description per locale
 export async function generateMetadata({
-  params: { locale }
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }): Promise<Metadata> {
+  const { locale } = await nextParams;
+
   const messages = await getMessages()
   const seo = (messages as any).seo
 
@@ -181,11 +183,13 @@ const SOFTWARE_SCHEMA = {
   }
 }
 
-export default function HomePage({
-  params: { locale }
+export default async function HomePage({
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }) {
+  const { locale } = await nextParams;
+
   const isFr = locale === 'fr'
   const schemas = isFr
     ? [FAQ_SCHEMA_FR, SERVICE_SCHEMA_FR, SOFTWARE_SCHEMA]

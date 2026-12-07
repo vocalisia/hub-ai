@@ -4,9 +4,10 @@ const createNextIntlPlugin = require('next-intl/plugin')
 const withNextIntl = createNextIntlPlugin('./i18n.ts')
 
 const nextConfig = {
+  outputFileTracingRoot: __dirname,
+  serverExternalPackages: ['sharp'],
   experimental: {
-    serverComponentsExternalPackages: ['sharp'],
-    // Tree-shake large packages — emits per-export chunks so unused
+    // Tree-shake large packages â€” emits per-export chunks so unused
     // framer-motion features are dropped from each route bundle
     optimizePackageImports: ['framer-motion', 'lucide-react']
   },

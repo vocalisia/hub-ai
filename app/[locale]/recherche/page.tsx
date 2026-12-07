@@ -21,10 +21,12 @@ const SEO: Record<string, { title: string; description: string }> = {
 }
 
 export async function generateMetadata({
-  params: { locale },
+  params: nextParams,
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }): Promise<Metadata> {
+  const { locale } = await nextParams;
+
   const seo = SEO[locale] ?? SEO.fr
   const url = `https://ai-due.com/${locale}/recherche`
 

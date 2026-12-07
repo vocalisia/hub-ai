@@ -6,10 +6,12 @@ import PromptGenerator from '@/components/tools/PromptGenerator'
 export const dynamic = 'force-dynamic'
 
 export async function generateMetadata({
-  params: { locale }
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }): Promise<Metadata> {
+  const { locale } = await nextParams;
+
   const canonicalUrl = 'https://ai-due.com/fr/tools/prompt'
 
   return {
@@ -34,10 +36,12 @@ export async function generateMetadata({
 }
 
 export default async function PromptPage({
-  params: { locale }
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }) {
+  const { locale } = await nextParams;
+
   if (locale !== 'fr') {
     permanentRedirect('/fr/tools/prompt')
   }

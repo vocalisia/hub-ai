@@ -14,7 +14,9 @@ export const metadata: Metadata = {
   },
 }
 
-export default function TermsPage({ params }: { params: { locale: string } }) {
+export default async function TermsPage({ params: nextParams }: { params: Promise<{ locale: string }> }) {
+  const params = await nextParams;
+
   const locale = params.locale
   const isFr = locale === 'fr'
   const isDe = locale === 'de'

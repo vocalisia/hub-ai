@@ -1,17 +1,18 @@
 import { getTranslations } from 'next-intl/server'
-import nextDynamic from 'next/dynamic'
+import { Globe3D } from '@/components/ClientOnlyScenes'
 import type { Metadata } from 'next'
 import CitySidebar from '@/components/CitySidebar'
 
 export const dynamic = 'force-dynamic'
 
-const Globe3D = nextDynamic(() => import('@/components/Globe3D'), { ssr: false })
 
 export async function generateMetadata({
-  params: { locale }
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }): Promise<Metadata> {
+  const { locale } = await nextParams;
+
   const t = await getTranslations({ locale, namespace: 'seo' })
   const canonicalUrl = `https://ai-due.com/${locale}/carte`
 
@@ -38,10 +39,12 @@ export async function generateMetadata({
 }
 
 export default async function CartePage({
-  params: { locale }
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }) {
+  const { locale } = await nextParams;
+
   const t = await getTranslations({ locale, namespace: 'map' })
 
   return (

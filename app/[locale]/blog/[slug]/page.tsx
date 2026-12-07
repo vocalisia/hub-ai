@@ -1,7 +1,10 @@
 import { getAllPosts, getPostsByCountry } from '@/lib/blog'
+import { blogGeoMetadata } from '@/lib/blog-geo'
 import ReactMarkdown from 'react-markdown'
+import remarkGfm from 'remark-gfm'
 import { notFound, permanentRedirect } from 'next/navigation'
-import Link from 'next/link'
+import Link from '@/components/CanonicalLink'
+import { canonicalHref } from '@/lib/canonical-links'
 import type { Metadata } from 'next'
 import ReadingProgress from '@/components/ReadingProgress'
 
@@ -9,6 +12,7 @@ export const revalidate = 86400
 
 const markdownComponents = {
   h1: ({ node: _node, ...props }: any) => <h2 {...props} />,
+  a: ({ node: _node, href, ...props }: any) => <a {...props} href={href ? canonicalHref(href) : href} />,
 }
 
 const BLOG_SLUG_ALIASES: Record<string, string> = {
@@ -129,10 +133,12 @@ function extractHowToSteps(content: string) {
 }
 
 export async function generateMetadata({
-  params
+  params: nextParams
 }: {
-  params: { locale: string; slug: string }
+  params: Promise<{ locale: string; slug: string }>
 }): Promise<Metadata> {
+  const params = await nextParams;
+
   const posts = getAllPosts(params.locale)
   const post = posts.find(p => p.slug === params.slug)
   if (!post) return {}
@@ -153,12 +159,7 @@ export async function generateMetadata({
         'it': `https://ai-due.com/it/blog/${slug}`,
       }
     },
-    other: {
-      'geo.region': post.geo?.country,
-      'geo.placename': post.geo?.city,
-      'geo.position': `${post.geo?.lat};${post.geo?.lng}`,
-      'ICBM': `${post.geo?.lat}, ${post.geo?.lng}`
-    },
+    other: blogGeoMetadata(post.geo),
     openGraph: {
       title: post.title,
       description: post.excerpt,
@@ -173,11 +174,13 @@ export async function generateMetadata({
   }
 }
 
-export default function BlogPostPage({
-  params
+export default async function BlogPostPage({
+  params: nextParams
 }: {
-  params: { locale: string; slug: string }
+  params: Promise<{ locale: string; slug: string }>
 }) {
+  const params = await nextParams;
+
   const posts = getAllPosts(params.locale)
   const post = posts.find(p => p.slug === params.slug)
   if (!post) redirectLegacySlug(params.locale, params.slug)
@@ -370,7 +373,7 @@ export default function BlogPostPage({
 
             {/* Content */}
             <article className="prose prose-invert prose-purple max-w-none mb-20 prose-premium">
-              <ReactMarkdown components={markdownComponents}>{post.content}</ReactMarkdown>
+              <ReactMarkdown components={markdownComponents} remarkPlugins={[remarkGfm]}>{post.content}</ReactMarkdown>
             </article>
 
             {/* Author card */}

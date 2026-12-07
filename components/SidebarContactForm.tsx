@@ -3,12 +3,13 @@
 import { useState } from 'react'
 
 export default function SidebarContactForm({ locale }: { locale: string }) {
-  const [formData, setFormData] = useState({ name: '', email: '', message: '' })
+  const [formData, setFormData] = useState({ name: '', email: '', phone: '', message: '' })
   const [status, setStatus] = useState<'idle' | 'sending' | 'sent' | 'error'>('idle')
 
   const labels = {
     name: locale === 'en' ? 'Name' : locale === 'de' ? 'Name' : locale === 'it' ? 'Nome' : 'Nom',
     email: 'Email',
+    phone: locale === 'en' ? 'Phone' : locale === 'de' ? 'Telefon' : locale === 'it' ? 'Telefono' : 'Téléphone',
     message: locale === 'en' ? 'Message' : locale === 'de' ? 'Nachricht' : locale === 'it' ? 'Messaggio' : 'Message',
     send: locale === 'en' ? 'Send' : locale === 'de' ? 'Senden' : locale === 'it' ? 'Invia' : 'Envoyer',
     sending: locale === 'en' ? 'Sending...' : locale === 'de' ? 'Wird gesendet...' : locale === 'it' ? 'Invio...' : 'Envoi...',
@@ -23,25 +24,25 @@ export default function SidebarContactForm({ locale }: { locale: string }) {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
+    if (status === 'sending') return
     setStatus('sending')
 
     try {
-      const res = await fetch('https://api.web3forms.com/submit', {
+      const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          access_key: '0ab0bb41-b3fc-46cd-9498-7007bb919de5',
-          subject: `ai-due.com - Nouveau message de ${formData.name}`,
-          from_site: 'ai-due.com',
           name: formData.name,
           email: formData.email,
+          phone: formData.phone,
           message: formData.message,
         }),
       })
       const data = await res.json()
-      if (!data.success) throw new Error(data.message || 'Failed')
+      if (!res.ok || data.success !== true) throw new Error('Contact failed')
       setStatus('sent')
-      setFormData({ name: '', email: '', message: '' })
+      setFormData({ name: '', email: '', phone: '', message: '' })
+      try { (window as Window & { gtag?: (...args: unknown[]) => void }).gtag?.('event', 'generate_lead', { form_id: 'contact', method: 'contact_form' }) } catch { /* Preserve confirmed contact if Analytics is unavailable. */ }
     } catch {
       setStatus('error')
     }
@@ -56,7 +57,7 @@ export default function SidebarContactForm({ locale }: { locale: string }) {
       {status === 'sent' ? (
         <p className="text-green-400 text-sm text-center py-4">{labels.sent}</p>
       ) : (
-        <form onSubmit={handleSubmit} className="space-y-3">
+        <form onSubmit={handleSubmit} data-confirmed-lead="contact" className="space-y-3">
           <input
             type="text"
             name="name"
@@ -73,6 +74,20 @@ export default function SidebarContactForm({ locale }: { locale: string }) {
             value={formData.email}
             onChange={handleChange}
             placeholder={labels.email}
+            className={inputClass}
+          />
+          <input
+            type="tel"
+            name="phone"
+            autoComplete="tel"
+            required
+            minLength={8}
+            maxLength={32}
+            pattern={'[+0-9\\(\\) .\\-]{8,32}'}
+            value={formData.phone}
+            onChange={handleChange}
+            placeholder={labels.phone}
+            aria-label={labels.phone}
             className={inputClass}
           />
           <textarea

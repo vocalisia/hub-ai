@@ -4,8 +4,10 @@ const MIRO_API_URL = process.env.MIRO_API_URL
 
 export async function GET(
   _req: NextRequest,
-  { params }: { params: { id: string } },
+  { params: nextParams }: { params: Promise<{ id: string }> },
 ) {
+  const params = await nextParams;
+
   const id = params.id
 
   if (!MIRO_API_URL || id.startsWith('demo-')) {

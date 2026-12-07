@@ -12,10 +12,12 @@ const GeoFilter = nextDynamic(() => import('@/components/GeoFilter'), {
 export const dynamic = 'force-dynamic'
 
 export async function generateMetadata({
-  params: { locale }
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }): Promise<Metadata> {
+  const { locale } = await nextParams;
+
   const canonicalUrl = `https://ai-due.com/${locale}/blog`
 
   return {
@@ -42,12 +44,15 @@ export async function generateMetadata({
 }
 
 export default async function BlogPage({
-  params: { locale },
-  searchParams
+  params: nextParams,
+  searchParams: nextSearchParams
 }: {
-  params: { locale: string }
-  searchParams: { geo?: string }
+  params: Promise<{ locale: string }>
+  searchParams: Promise<{ geo?: string }>
 }) {
+  const { locale } = await nextParams;
+  const searchParams = await nextSearchParams;
+
   const t = await getTranslations({ locale, namespace: 'blog' })
   const allPosts = getAllPosts(locale)
 

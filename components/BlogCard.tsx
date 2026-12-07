@@ -1,5 +1,5 @@
 'use client'
-import Link from 'next/link'
+import Link from '@/components/CanonicalLink'
 import { motion } from 'framer-motion'
 import { BlogPost } from '@/lib/blog'
 

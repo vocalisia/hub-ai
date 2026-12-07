@@ -6,10 +6,12 @@ import { permanentRedirect } from 'next/navigation'
 export const dynamic = 'force-dynamic'
 
 export async function generateMetadata({
-  params: { locale }
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }): Promise<Metadata> {
+  const { locale } = await nextParams;
+
   return {
     title: 'eBooks IA — Guides Experts Architecture & Intelligence Artificielle | AI-Due',
     description: 'Téléchargez nos eBooks gratuits sur l\'architecture IA, l\'IA générative et l\'intelligence artificielle. Guides complets avec cas pratiques, design patterns et déploiement.',
@@ -126,10 +128,12 @@ const EBOOKS: EbookData[] = [
 ]
 
 export default async function EbooksPage({
-  params: { locale }
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }) {
+  const { locale } = await nextParams;
+
   if (locale !== 'fr') {
     permanentRedirect('/fr/ebooks')
   }

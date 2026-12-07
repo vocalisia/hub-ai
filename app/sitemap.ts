@@ -35,7 +35,6 @@ const STATIC_PAGES: PageDef[] = [
   { path: 'quiz', changeFrequency: 'monthly', priority: 0.7, locales: [DEFAULT_LOCALE] },
   { path: 'blog', changeFrequency: 'daily', priority: 0.9 },
   { path: 'careers', changeFrequency: 'monthly', priority: 0.6 },
-  { path: 'contact', changeFrequency: 'yearly', priority: 0.6 },
 ]
 
 const QUIZ_SLUGS = [

@@ -1,14 +1,10 @@
-import dynamic from 'next/dynamic'
+import { NeuralNetworkBuilder, PipelineChallenge, MemoryIA, PromptGame } from '@/components/ClientOnlyScenes'
 import { notFound, permanentRedirect } from 'next/navigation'
 import type { Metadata } from 'next'
 
 export { }
 export const revalidate = 0
 
-const NeuralNetworkBuilder = dynamic(() => import('@/components/games/NeuralNetworkBuilder'), { ssr: false })
-const PipelineChallenge = dynamic(() => import('@/components/games/PipelineChallenge'), { ssr: false })
-const MemoryIA = dynamic(() => import('@/components/games/MemoryIA'), { ssr: false })
-const PromptGame = dynamic(() => import('@/components/games/PromptGame'), { ssr: false })
 
 const GAMES: Record<string, { component: any; title: string; description: string; icon: string }> = {
   'neural-network': { component: NeuralNetworkBuilder, title: 'Neural Network Builder', description: 'Construisez un reseau de neurones en connectant les noeuds', icon: '🧠' },
@@ -17,7 +13,9 @@ const GAMES: Record<string, { component: any; title: string; description: string
   'prompt-engineering': { component: PromptGame, title: 'Prompt Engineering Game', description: 'Ecrivez le meilleur prompt pour chaque defi', icon: '✍️' },
 }
 
-export async function generateMetadata({ params }: { params: { locale: string; slug: string } }): Promise<Metadata> {
+export async function generateMetadata({ params: nextParams }: { params: Promise<{ locale: string; slug: string }> }): Promise<Metadata> {
+  const params = await nextParams;
+
   const game = GAMES[params.slug]
   if (!game) return {}
   const slug = params.slug
@@ -35,7 +33,9 @@ export async function generateMetadata({ params }: { params: { locale: string; s
   }
 }
 
-export default function GamePage({ params }: { params: { locale: string; slug: string } }) {
+export default async function GamePage({ params: nextParams }: { params: Promise<{ locale: string; slug: string }> }) {
+  const params = await nextParams;
+
   const game = GAMES[params.slug]
   if (!game) notFound()
   if (params.locale !== 'fr') permanentRedirect(`/fr/games/${params.slug}`)

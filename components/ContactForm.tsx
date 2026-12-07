@@ -7,6 +7,7 @@ export default function ContactForm() {
   const [formData, setFormData] = useState({
     name: '',
     email: '',
+    phone: '',
     subject: '',
     message: ''
   })
@@ -14,25 +15,26 @@ export default function ContactForm() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault()
+    if (status === 'sending') return
     setStatus('sending')
 
     try {
-      const res = await fetch('https://api.web3forms.com/submit', {
+      const res = await fetch('/api/contact', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
-          access_key: '0ab0bb41-b3fc-46cd-9498-7007bb919de5',
-          subject: `ai-due.com - Nouveau message de ${formData.name}`,
-          from_site: 'ai-due.com',
           name: formData.name,
           email: formData.email,
+          phone: formData.phone,
+          subject: formData.subject,
           message: formData.message,
         }),
       })
       const data = await res.json()
-      if (!data.success) throw new Error(data.message || 'Failed')
+      if (!res.ok || data.success !== true) throw new Error('Contact failed')
       setStatus('sent')
-      setFormData({ name: '', email: '', subject: '', message: '' })
+      setFormData({ name: '', email: '', phone: '', subject: '', message: '' })
+      try { (window as Window & { gtag?: (...args: unknown[]) => void }).gtag?.('event', 'generate_lead', { form_id: 'contact', method: 'contact_form' }) } catch { /* Preserve confirmed contact if Analytics is unavailable. */ }
     } catch {
       setStatus('error')
     }
@@ -48,6 +50,7 @@ export default function ContactForm() {
       animate={{ opacity: 1, y: 0 }}
       transition={{ duration: 0.5, delay: 0.1 }}
       onSubmit={handleSubmit}
+      data-confirmed-lead="contact"
       className="p-8 rounded-2xl bg-white/[0.02] border border-white/[0.06] space-y-6"
     >
       {/* Name + Email row */}
@@ -82,6 +85,11 @@ export default function ContactForm() {
             className="input-premium"
           />
         </div>
+      </div>
+
+      <div>
+        <label htmlFor="phone" className="block text-sm font-medium text-gray-400 mb-2">Téléphone *</label>
+        <input type="tel" id="phone" name="phone" autoComplete="tel" required minLength={8} maxLength={32} pattern={'[+0-9\\(\\) .\\-]{8,32}'} value={formData.phone} onChange={handleChange} className="input-premium" />
       </div>
 
       {/* Subject */}

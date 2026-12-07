@@ -38,7 +38,9 @@ const labels: Record<string, { badge: string; title: string; subtitle: string; c
   it: { badge: 'Quiz Interattivi', title: 'Quiz', subtitle: 'Testa le tue conoscenze, valuta la tua maturita e scopri le migliori soluzioni IA.', cta: 'Inizia' }
 }
 
-export default function QuizListPage({ params: { locale } }: { params: { locale: string } }) {
+export default async function QuizListPage({ params: nextParams }: { params: Promise<{ locale: string }> }) {
+  const { locale } = await nextParams;
+
   const l = labels[locale] || labels.fr
 
   return (

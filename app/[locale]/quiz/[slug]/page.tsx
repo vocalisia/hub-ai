@@ -15,7 +15,9 @@ function t(obj: Record<string, string>, locale: string): string {
   return obj[locale] || obj['fr'] || ''
 }
 
-export async function generateMetadata({ params }: { params: { locale: string; slug: string } }): Promise<Metadata> {
+export async function generateMetadata({ params: nextParams }: { params: Promise<{ locale: string; slug: string }> }): Promise<Metadata> {
+  const params = await nextParams;
+
   const quiz = QUIZZES.find(q => q.slug === params.slug)
   if (!quiz) return {}
   const title = t(quiz.title, params.locale)
@@ -36,7 +38,9 @@ export async function generateMetadata({ params }: { params: { locale: string; s
   }
 }
 
-export default function QuizPage({ params }: { params: { locale: string; slug: string } }) {
+export default async function QuizPage({ params: nextParams }: { params: Promise<{ locale: string; slug: string }> }) {
+  const params = await nextParams;
+
   const quiz = QUIZZES.find(q => q.slug === params.slug)
   if (!quiz) notFound()
 

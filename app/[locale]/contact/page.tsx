@@ -23,10 +23,12 @@ const CONTACT_SEO: Record<string, { title: string; description: string }> = {
 }
 
 export async function generateMetadata({
-  params: { locale }
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }): Promise<Metadata> {
+  const { locale } = await nextParams;
+
   const seo = CONTACT_SEO[locale] ?? CONTACT_SEO.en
   const url = `https://ai-due.com/${locale}/contact`
 
@@ -60,10 +62,12 @@ export async function generateMetadata({
 }
 
 export default async function ContactPage({
-  params: { locale }
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }) {
+  const { locale } = await nextParams;
+
   return (
     <main className="min-h-screen bg-[#030014] relative">
       {/* Background effects */}

@@ -2,10 +2,12 @@ import CareersPage from '@/components/CareersPage'
 import type { Metadata } from 'next'
 
 export async function generateMetadata({
-  params: { locale },
+  params: nextParams,
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }): Promise<Metadata> {
+  const { locale } = await nextParams;
+
   const canonicalUrl = `https://ai-due.com/${locale}/careers`
 
   return {

@@ -6,10 +6,12 @@ import ROICalculator from '@/components/tools/ROICalculator'
 export const dynamic = 'force-dynamic'
 
 export async function generateMetadata({
-  params: { locale }
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }): Promise<Metadata> {
+  const { locale } = await nextParams;
+
   const canonicalUrl = 'https://ai-due.com/fr/tools/roi'
 
   return {
@@ -34,10 +36,12 @@ export async function generateMetadata({
 }
 
 export default async function ROIPage({
-  params: { locale }
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }) {
+  const { locale } = await nextParams;
+
   if (locale !== 'fr') {
     permanentRedirect('/fr/tools/roi')
   }

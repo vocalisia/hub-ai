@@ -1,9 +1,11 @@
 import { permanentRedirect } from 'next/navigation'
 
-export default function TarifsPage({
-  params: { locale },
+export default async function TarifsPage({
+  params: nextParams,
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }) {
+  const { locale } = await nextParams;
+
   permanentRedirect(`/${locale}/contact`)
 }

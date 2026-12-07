@@ -286,6 +286,7 @@ function GoldenBrain({ isMobile = false }: { isMobile?: boolean }) {
           <bufferGeometry>
             <bufferAttribute
               attach="attributes-position"
+              args={[positions, 3]}
               count={positions.length / 3}
               array={positions}
               itemSize={3}
@@ -481,6 +482,7 @@ function NeuronParticles() {
       <bufferGeometry>
         <bufferAttribute
           attach="attributes-position"
+          args={[initialPositions, 3]}
           count={count}
           array={initialPositions}
           itemSize={3}

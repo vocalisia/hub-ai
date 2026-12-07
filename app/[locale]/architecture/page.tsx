@@ -38,10 +38,12 @@ const ARCHITECTURE_SEO: Record<string, { title: string; description: string }> =
 }
 
 export async function generateMetadata({
-  params: { locale }
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }): Promise<Metadata> {
+  const { locale } = await nextParams;
+
   const seo = ARCHITECTURE_SEO[locale] ?? ARCHITECTURE_SEO.en
   const url = `https://ai-due.com/${locale}/architecture`
 

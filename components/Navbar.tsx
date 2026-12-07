@@ -2,7 +2,7 @@
 import { useState, type JSX } from 'react'
 import { useTranslations, useLocale } from 'next-intl'
 import { motion, AnimatePresence } from 'framer-motion'
-import Link from 'next/link'
+import Link from '@/components/CanonicalLink'
 import dynamic from 'next/dynamic'
 import { usePathname, useRouter } from 'next/navigation'
 

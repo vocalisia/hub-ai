@@ -6,10 +6,12 @@ import AIMaturityScore from '@/components/tools/AIMaturityScore'
 export const dynamic = 'force-dynamic'
 
 export async function generateMetadata({
-  params: { locale }
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }): Promise<Metadata> {
+  const { locale } = await nextParams;
+
   const canonicalUrl = 'https://ai-due.com/fr/tools/maturite'
 
   return {
@@ -34,10 +36,12 @@ export async function generateMetadata({
 }
 
 export default async function MaturitePage({
-  params: { locale }
+  params: nextParams
 }: {
-  params: { locale: string }
+  params: Promise<{ locale: string }>
 }) {
+  const { locale } = await nextParams;
+
   if (locale !== 'fr') {
     permanentRedirect('/fr/tools/maturite')
   }

@@ -1,13 +1,25 @@
 'use client'
-import Link from 'next/link'
+import Link from '@/components/CanonicalLink'
 import { useLocale } from 'next-intl'
 import dynamic from 'next/dynamic'
+import type { MouseEvent } from 'react'
 
 const Logo3D = dynamic(() => import('./Logo3D'), { ssr: false })
+
+const COOKIE_SETTINGS = { en: 'Cookie settings', fr: 'Paramètres des cookies', de: 'Cookie-Einstellungen', it: 'Impostazioni cookie' } as const
 
 export default function Footer() {
   const locale = useLocale()
   const currentYear = new Date().getFullYear()
+
+  const cookieSettingsLabel = COOKIE_SETTINGS[locale as keyof typeof COOKIE_SETTINGS] || COOKIE_SETTINGS.en
+
+  function openCookieSettings(event: MouseEvent<HTMLButtonElement>) {
+    const w = window as Window & { __hubCookieSettingsTrigger?: HTMLElement }
+    w.__hubCookieSettingsTrigger = event.currentTarget
+    w.dispatchEvent(new Event('hub:cookie-settings'))
+  }
+
 
   return (
     <footer
@@ -134,6 +146,15 @@ export default function Footer() {
             © {currentYear} AI-DUE. All rights reserved. Made in Switzerland.
           </p>
           <div className="flex items-center gap-5 text-xs text-white/40 flex-wrap justify-center">
+            <button
+              type="button"
+              id="cookie-settings-trigger"
+              aria-controls="cookie-consent-settings"
+              onClick={openCookieSettings}
+              className="min-h-[44px] text-white/70 hover:text-gold transition-colors focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold"
+            >
+              {cookieSettingsLabel}
+            </button>
             <Link href={`/${locale}/privacy`} className="hover:text-gold transition-colors">Privacy</Link>
             <Link href={`/${locale}/terms`} className="hover:text-gold transition-colors">Terms</Link>
             <Link href={`/${locale}/impressum`} className="hover:text-gold transition-colors">Impressum</Link>
