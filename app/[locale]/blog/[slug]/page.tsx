@@ -1,6 +1,7 @@
 import { getAllPosts, getPostsByCountry } from '@/lib/blog'
+import { blogGeoMetadata } from '@/lib/blog-geo'
 import ReactMarkdown from 'react-markdown'
-import { notFound, permanentRedirect } from 'next/navigation'
+import { notFound, permanentRedirect, redirect } from 'next/navigation'
 import Link from 'next/link'
 import type { Metadata } from 'next'
 import ReadingProgress from '@/components/ReadingProgress'
@@ -146,19 +147,11 @@ export async function generateMetadata({
     keywords: post.tags.join(', '),
     alternates: {
       canonical: `https://ai-due.com/${locale}/blog/${slug}`,
-      languages: {
-        'fr': `https://ai-due.com/fr/blog/${slug}`,
-        'en': `https://ai-due.com/en/blog/${slug}`,
-        'de': `https://ai-due.com/de/blog/${slug}`,
-        'it': `https://ai-due.com/it/blog/${slug}`,
-      }
+      languages: Object.fromEntries(post.availableLocales.map(language => [
+        language, `https://ai-due.com/${language}/blog/${slug}`,
+      ]))
     },
-    other: {
-      'geo.region': post.geo?.country,
-      'geo.placename': post.geo?.city,
-      'geo.position': `${post.geo?.lat};${post.geo?.lng}`,
-      'ICBM': `${post.geo?.lat}, ${post.geo?.lng}`
-    },
+    other: blogGeoMetadata(post.geo),
     openGraph: {
       title: post.title,
       description: post.excerpt,
@@ -180,10 +173,14 @@ export default function BlogPostPage({
 }) {
   const posts = getAllPosts(params.locale)
   const post = posts.find(p => p.slug === params.slug)
+  if (!post && params.locale !== 'fr' && ['en', 'de', 'it'].includes(params.locale)) {
+    const frenchPost = getAllPosts('fr').find(p => p.slug === params.slug)
+    if (frenchPost) redirect(`/fr/blog/${frenchPost.slug}`)
+  }
   if (!post) redirectLegacySlug(params.locale, params.slug)
   if (!post) notFound()
 
-  const related = getPostsByCountry(post.geo?.country)
+  const related = getPostsByCountry(post.geo?.country, params.locale)
     .filter(p => p.slug !== post.slug)
     .slice(0, 3)
   const faqItems = extractFaq(post.content)
@@ -244,6 +241,36 @@ export default function BlogPostPage({
                       "longitude": post.geo?.lng
                     }
                   }
+                })
+              }}
+            />
+            {/* Schema.org BreadcrumbList */}
+            <script
+              type="application/ld+json"
+              dangerouslySetInnerHTML={{
+                __html: JSON.stringify({
+                  "@context": "https://schema.org",
+                  "@type": "BreadcrumbList",
+                  "itemListElement": [
+                    {
+                      "@type": "ListItem",
+                      "position": 1,
+                      "name": "AI-Due",
+                      "item": `https://ai-due.com/${params.locale}`
+                    },
+                    {
+                      "@type": "ListItem",
+                      "position": 2,
+                      "name": "Blog",
+                      "item": `https://ai-due.com/${params.locale}/blog`
+                    },
+                    {
+                      "@type": "ListItem",
+                      "position": 3,
+                      "name": post.title,
+                      "item": `https://ai-due.com/${params.locale}/blog/${params.slug}`
+                    }
+                  ]
                 })
               }}
             />
