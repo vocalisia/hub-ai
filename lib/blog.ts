@@ -22,6 +22,8 @@ export interface BlogPost {
   excerpt: string
   coverImage?: string
   content: string
+  /** false when this locale renders the French source (no locale file, no localized title) */
+  translated: boolean
 }
 
 export function getAllPosts(locale: string = 'fr'): BlogPost[] {
@@ -76,7 +78,8 @@ export function getAllPosts(locale: string = 'fr'): BlogPost[] {
         readTime: data.readTime || 5,
         excerpt,
         coverImage: data.coverImage,
-        content
+        content,
+        translated: locale === 'fr' || isTranslated || Boolean(data[`title${locale.toUpperCase()}`]),
       }
     })
     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())

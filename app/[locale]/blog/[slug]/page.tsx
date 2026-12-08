@@ -151,13 +151,16 @@ export async function generateMetadata({
     description: post.excerpt,
     keywords: post.tags.join(', '),
     alternates: {
-      canonical: `https://ai-due.com/${locale}/blog/${slug}`,
-      languages: {
-        'fr': `https://ai-due.com/fr/blog/${slug}`,
-        'en': `https://ai-due.com/en/blog/${slug}`,
-        'de': `https://ai-due.com/de/blog/${slug}`,
-        'it': `https://ai-due.com/it/blog/${slug}`,
-      }
+      // Untranslated locales render the French text: point them to the French URL
+      // and only advertise hreflang alternates that are real translations.
+      canonical: post.translated
+        ? `https://ai-due.com/${locale}/blog/${slug}`
+        : `https://ai-due.com/fr/blog/${slug}`,
+      languages: Object.fromEntries(
+        (['fr', 'en', 'de', 'it'] as const)
+          .filter((l) => l === 'fr' || getAllPosts(l).some((p) => p.slug === slug && p.translated))
+          .map((l) => [l, `https://ai-due.com/${l}/blog/${slug}`])
+      )
     },
     other: blogGeoMetadata(post.geo),
     openGraph: {

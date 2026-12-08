@@ -105,6 +105,8 @@ function readBlogSlugsForLocale(locale: Locale): { slug: string; lastModified: D
         const { data } = matter(raw)
         const slug = String(data.slug || fallbackSlug).trim()
         if (isRedirectSource(locale, `blog/${slug}`)) return []
+        // Untranslated locale pages canonicalize to /fr: keep them out of the sitemap.
+        if (locale !== DEFAULT_LOCALE && filePath !== localePath && !data[`title${locale.toUpperCase()}`]) return []
         if (!slug || seen.has(slug)) return []
         seen.add(slug)
         return [{ slug, lastModified }]
