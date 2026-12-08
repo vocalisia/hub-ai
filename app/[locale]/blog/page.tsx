@@ -11,6 +11,13 @@ const GeoFilter = nextDynamic(() => import('@/components/GeoFilter'), {
 
 export const dynamic = 'force-dynamic'
 
+const BLOG_META = {
+  fr: { title: 'Blog IA — Articles Experts Geolocalises | Hub AI', description: 'Articles IA geolocalises : Suisse, Europe, Canada, USA. SEO local + expertise IA.' },
+  en: { title: 'AI Blog — Expert Articles by Region | Hub AI', description: 'AI articles by region: Switzerland, Europe, Canada, USA. Local SEO and hands-on AI expertise.' },
+  de: { title: 'KI-Blog — Fachartikel nach Region | Hub AI', description: 'KI-Artikel nach Region: Schweiz, Europa, Kanada, USA. Lokales SEO und praktische KI-Expertise.' },
+  it: { title: 'Blog IA — Articoli esperti per regione | Hub AI', description: 'Articoli sull’IA per regione: Svizzera, Europa, Canada, USA. SEO locale e competenza pratica sull’IA.' },
+}
+
 export async function generateMetadata({
   params: nextParams
 }: {
@@ -21,8 +28,8 @@ export async function generateMetadata({
   const canonicalUrl = `https://ai-due.com/${locale}/blog`
 
   return {
-    title: 'Blog IA — Articles Experts Geolocalises | Hub AI',
-    description: 'Articles IA geolocalises : Suisse, Europe, Canada, USA. SEO local + expertise IA.',
+    title: BLOG_META[locale as keyof typeof BLOG_META]?.title ?? BLOG_META.fr.title,
+    description: BLOG_META[locale as keyof typeof BLOG_META]?.description ?? BLOG_META.fr.description,
     alternates: {
       canonical: canonicalUrl,
       languages: {

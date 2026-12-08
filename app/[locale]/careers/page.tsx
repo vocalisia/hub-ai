@@ -1,6 +1,13 @@
 import CareersPage from '@/components/CareersPage'
 import type { Metadata } from 'next'
 
+const CAREERS_META = {
+  en: { title: 'Careers · AI-DUE — Join our global sales team', description: 'AI-DUE recruits Sales Development Reps, Setters, Account Executives and Enterprise Closers. Remote sales roles for the AI market.' },
+  fr: { title: 'Carrières · AI-DUE — Rejoignez notre équipe commerciale', description: 'AI-DUE recrute des SDR, setters, account executives et closers grands comptes. Postes commerciaux à distance sur le marché de l’IA.' },
+  de: { title: 'Karriere · AI-DUE — Werden Sie Teil unseres Vertriebsteams', description: 'AI-DUE sucht Sales Development Reps, Setter, Account Executives und Enterprise Closer. Remote-Vertriebsstellen im KI-Markt.' },
+  it: { title: 'Lavora con noi · AI-DUE — Entra nel nostro team commerciale', description: 'AI-DUE cerca Sales Development Rep, setter, account executive e closer enterprise. Ruoli commerciali da remoto nel mercato dell’IA.' },
+}
+
 export async function generateMetadata({
   params: nextParams,
 }: {
@@ -11,9 +18,8 @@ export async function generateMetadata({
   const canonicalUrl = `https://ai-due.com/${locale}/careers`
 
   return {
-    title: 'Careers · AI-DUE — Join our global sales team',
-    description:
-      'AI-DUE recruits Sales Development Reps, Setters, Account Executives and Enterprise Closers. Remote sales roles for the AI market.',
+    title: CAREERS_META[locale as keyof typeof CAREERS_META]?.title ?? CAREERS_META.en.title,
+    description: CAREERS_META[locale as keyof typeof CAREERS_META]?.description ?? CAREERS_META.en.description,
     alternates: {
       canonical: canonicalUrl,
       languages: {
