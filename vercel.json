@@ -1,6 +1,191 @@
 {
   "redirects": [
     {
+      "source": "/de/blog/n8n-self-hosted-architecture-ia",
+      "destination": "/de/blog/n8n-self-hosted-agent-ia-stack",
+      "permanent": true
+    },
+    {
+      "source": "/de/blog/n8n-self-hosted-securite-rgpd",
+      "destination": "/de/blog/n8n-self-hosted-agent-ia-stack",
+      "permanent": true
+    },
+    {
+      "source": "/de/blog/agent-ia-hubspot-playbook-revops",
+      "destination": "/de/blog/agent-ia-hubspot-donnees-propres",
+      "permanent": true
+    },
+    {
+      "source": "/de/blog/agent-ia-hubspot-workflow-commercial",
+      "destination": "/de/blog/agent-ia-hubspot-donnees-propres",
+      "permanent": true
+    },
+    {
+      "source": "/de/blog/plateforme-agent-ia-connecteurs-api",
+      "destination": "/de/blog/plateforme-agent-ia-criteres-selection",
+      "permanent": true
+    },
+    {
+      "source": "/de/blog/plateforme-agent-ia-open-source-vs-saas",
+      "destination": "/de/blog/plateforme-agent-ia-criteres-selection",
+      "permanent": true
+    },
+    {
+      "source": "/de/blog/automatisation-ia-b2b-playbook",
+      "destination": "/de/blog/automatisation-ia-b2b-support-client",
+      "permanent": true
+    },
+    {
+      "source": "/de/blog/automatisation-ia-b2b-prospection",
+      "destination": "/de/blog/automatisation-ia-b2b-support-client",
+      "permanent": true
+    },
+    {
+      "source": "/de/blog/scenario-ia-make-crm-email",
+      "destination": "/de/blog/scenario-ia-make-automatisation",
+      "permanent": true
+    },
+    {
+      "source": "/de/blog/scenario-ia-make-vs-n8n",
+      "destination": "/de/blog/scenario-ia-make-automatisation",
+      "permanent": true
+    },
+    {
+      "source": "/de/blog/workflow-ia-cartographie-processus",
+      "destination": "/de/blog/workflow-ia-rag-crm-support",
+      "permanent": true
+    },
+    {
+      "source": "/de/blog/multi-agent-framework-langgraph-crewai-autogen",
+      "destination": "/de/blog/multi-agent-framework-comparatif-production",
+      "permanent": true
+    },
+    {
+      "source": "/de/blog/multi-agent-framework-orchestration",
+      "destination": "/de/blog/multi-agent-framework-comparatif-production",
+      "permanent": true
+    },
+    {
+      "source": "/de/blog/crewai-vs-autogen-choix-framework",
+      "destination": "/de/blog/multi-agent-framework-comparatif-production",
+      "permanent": true
+    },
+    {
+      "source": "/de/blog/alternative-zapier-open-source-pme",
+      "destination": "/de/blog/alternative-zapier-open-source-n8n-activepieces",
+      "permanent": true
+    },
+    {
+      "source": "/de/blog/alternative-zapier-open-source-ia",
+      "destination": "/de/blog/alternative-zapier-open-source-n8n-activepieces",
+      "permanent": true
+    },
+    {
+      "source": "/de/blog/agent-ia-definition-llm-citation",
+      "destination": "/de/blog/agent-ia-vs-automation-classique",
+      "permanent": true
+    },
+    {
+      "source": "/de/blog/agent-ia-entreprise-guide-2026",
+      "destination": "/de/blog/agent-ia-vs-automation-classique",
+      "permanent": true
+    },
+    {
+      "source": "/de/blog/ia-entreprise-gouvernance-agents",
+      "destination": "/de/blog/ia-entreprise-roadmap-90-jours",
+      "permanent": true
+    },
+    {
+      "source": "/it/blog/n8n-self-hosted-architecture-ia",
+      "destination": "/it/blog/n8n-self-hosted-agent-ia-stack",
+      "permanent": true
+    },
+    {
+      "source": "/it/blog/n8n-self-hosted-securite-rgpd",
+      "destination": "/it/blog/n8n-self-hosted-agent-ia-stack",
+      "permanent": true
+    },
+    {
+      "source": "/it/blog/agent-ia-hubspot-playbook-revops",
+      "destination": "/it/blog/agent-ia-hubspot-donnees-propres",
+      "permanent": true
+    },
+    {
+      "source": "/it/blog/agent-ia-hubspot-workflow-commercial",
+      "destination": "/it/blog/agent-ia-hubspot-donnees-propres",
+      "permanent": true
+    },
+    {
+      "source": "/it/blog/plateforme-agent-ia-connecteurs-api",
+      "destination": "/it/blog/plateforme-agent-ia-criteres-selection",
+      "permanent": true
+    },
+    {
+      "source": "/it/blog/plateforme-agent-ia-open-source-vs-saas",
+      "destination": "/it/blog/plateforme-agent-ia-criteres-selection",
+      "permanent": true
+    },
+    {
+      "source": "/it/blog/automatisation-ia-b2b-playbook",
+      "destination": "/it/blog/automatisation-ia-b2b-support-client",
+      "permanent": true
+    },
+    {
+      "source": "/it/blog/automatisation-ia-b2b-prospection",
+      "destination": "/it/blog/automatisation-ia-b2b-support-client",
+      "permanent": true
+    },
+    {
+      "source": "/it/blog/scenario-ia-make-crm-email",
+      "destination": "/it/blog/scenario-ia-make-automatisation",
+      "permanent": true
+    },
+    {
+      "source": "/it/blog/scenario-ia-make-vs-n8n",
+      "destination": "/it/blog/scenario-ia-make-automatisation",
+      "permanent": true
+    },
+    {
+      "source": "/it/blog/workflow-ia-observabilite-tests",
+      "destination": "/it/blog/workflow-ia-rag-crm-support",
+      "permanent": true
+    },
+    {
+      "source": "/it/blog/workflow-ia-cartographie-processus",
+      "destination": "/it/blog/workflow-ia-rag-crm-support",
+      "permanent": true
+    },
+    {
+      "source": "/it/blog/multi-agent-framework-orchestration",
+      "destination": "/it/blog/multi-agent-framework-comparatif-production",
+      "permanent": true
+    },
+    {
+      "source": "/it/blog/crewai-vs-autogen-choix-framework",
+      "destination": "/it/blog/multi-agent-framework-comparatif-production",
+      "permanent": true
+    },
+    {
+      "source": "/it/blog/alternative-zapier-open-source-ia",
+      "destination": "/it/blog/alternative-zapier-open-source-n8n-activepieces",
+      "permanent": true
+    },
+    {
+      "source": "/it/blog/agent-ia-definition-llm-citation",
+      "destination": "/it/blog/agent-ia-vs-automation-classique",
+      "permanent": true
+    },
+    {
+      "source": "/it/blog/agent-ia-entreprise-guide-2026",
+      "destination": "/it/blog/agent-ia-vs-automation-classique",
+      "permanent": true
+    },
+    {
+      "source": "/it/blog/ia-entreprise-gouvernance-agents",
+      "destination": "/it/blog/ia-entreprise-roadmap-90-jours",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "www.ai-due.com" }],
       "destination": "https://ai-due.com/:path*",
