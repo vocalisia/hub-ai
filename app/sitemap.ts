@@ -8,6 +8,18 @@ const LOCALES = ['en', 'fr', 'de', 'it'] as const
 const DEFAULT_LOCALE = 'fr'
 const REDIRECT_SOURCES = readRedirectSources()
 
+/**
+ * Language of the body of the root file content/blog/<file>.mdx (default French).
+ * Keep in sync with BLOG_SOURCE_LOCALE_OVERRIDES in lib/blog.ts.
+ */
+const BLOG_SOURCE_LOCALE_OVERRIDES: Record<string, Locale> = {
+  'ia-uk-2025': 'en',
+}
+
+function blogSourceLocale(slug: string): Locale {
+  return BLOG_SOURCE_LOCALE_OVERRIDES[slug] ?? DEFAULT_LOCALE
+}
+
 type Locale = (typeof LOCALES)[number]
 
 interface PageDef {
@@ -105,8 +117,9 @@ function readBlogSlugsForLocale(locale: Locale): { slug: string; lastModified: D
         const { data } = matter(raw)
         const slug = String(data.slug || fallbackSlug).trim()
         if (isRedirectSource(locale, `blog/${slug}`)) return []
-        // Untranslated locale pages canonicalize to /fr: keep them out of the sitemap.
-        if (locale !== DEFAULT_LOCALE && filePath !== localePath && !data[`title${locale.toUpperCase()}`]) return []
+        // Untranslated locale pages (root body served, a titleXX alone does not count)
+        // canonicalize to the source language: keep them out of the sitemap.
+        if (filePath !== localePath && locale !== blogSourceLocale(slug)) return []
         if (!slug || seen.has(slug)) return []
         seen.add(slug)
         return [{ slug, lastModified }]
@@ -154,8 +167,9 @@ function buildBlogAlternates(slug: string, slugsByLocale: Record<Locale, Set<str
       langs[loc] = makeUrl(loc, `blog/${slug}`)
     }
   }
-  if (slugsByLocale[DEFAULT_LOCALE].has(slug) && !isRedirectSource(DEFAULT_LOCALE, `blog/${slug}`)) {
-    langs['x-default'] = makeUrl(DEFAULT_LOCALE, `blog/${slug}`)
+  const source = blogSourceLocale(slug)
+  if (slugsByLocale[source].has(slug) && !isRedirectSource(source, `blog/${slug}`)) {
+    langs['x-default'] = makeUrl(source, `blog/${slug}`)
   }
   return langs
 }

@@ -30,4 +30,22 @@ for (const locale of ['en', 'fr', 'de', 'it']) {
   assert.equal(contact.length, 1, `${locale} contact must be emitted exactly once`)
   assert.equal(contact[0].changeFrequency, 'monthly', 'Preserve the primary contact definition')
 }
+// 466 = 479 (after bb7841f) - 13: en/de/it of 4 French-body posts that only had a
+// frontmatter titleEN/DE/IT (12) + /fr/blog/ia-uk-2025 (English body, canonical /en) (1).
+const EXPECTED_ENTRIES = 466
+assert.equal(entries.length, EXPECTED_ENTRIES, `Sitemap must contain ${EXPECTED_ENTRIES} entries`)
+const urls = new Set(entries.map(row => row.url))
+for (const url of [
+  'https://ai-due.com/de/blog/ai-agents-for-business-2026-04-14',
+  'https://ai-due.com/it/blog/plateforme-ia-entreprise-comparatif',
+  'https://ai-due.com/fr/blog/ia-uk-2025',
+]) assert(!urls.has(url), `Untranslated fallback must not be in sitemap: ${url}`)
+for (const url of [
+  'https://ai-due.com/fr/blog/plateforme-ia-entreprise-comparatif',
+  'https://ai-due.com/en/blog/ia-uk-2025',
+  'https://ai-due.com/de/blog/ia-uk-2025',
+]) assert(urls.has(url), `Real-body blog URL missing from sitemap: ${url}`)
+const ukAlternates = entries.find(row => row.url === 'https://ai-due.com/en/blog/ia-uk-2025').alternates.languages
+assert.equal(ukAlternates.fr, undefined, 'ia-uk-2025 must not advertise an fr alternate')
+assert.equal(ukAlternates['x-default'], 'https://ai-due.com/en/blog/ia-uk-2025', 'ia-uk-2025 x-default must be the English original')
 console.log(JSON.stringify({ test: 'sitemap-contract', status: 'PASS', entries: entries.length, unique: seen.size, contactLocales: 4 }))
