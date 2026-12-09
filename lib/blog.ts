@@ -4,6 +4,14 @@ import matter from 'gray-matter'
 
 const BLOG_DIR = path.join(process.cwd(), 'content/blog')
 
+/**
+ * Language of the body of the root file content/blog/<file>.mdx (default 'fr').
+ * Keep in sync with BLOG_SOURCE_LOCALE_OVERRIDES in app/sitemap.ts.
+ */
+export const BLOG_SOURCE_LOCALE_OVERRIDES: Record<string, string> = {
+  'ia-uk-2025': 'en',
+}
+
 export interface BlogPost {
   slug: string
   title: string
@@ -22,8 +30,10 @@ export interface BlogPost {
   excerpt: string
   coverImage?: string
   content: string
-  /** false when this locale renders the French source (no locale file, no localized title) */
+  /** false when this locale renders the source-language body (no locale file) */
   translated: boolean
+  /** language of the root file body: canonical / x-default target for untranslated locales */
+  sourceLocale: string
 }
 
 export function getAllPosts(locale: string = 'fr'): BlogPost[] {
@@ -79,7 +89,9 @@ export function getAllPosts(locale: string = 'fr'): BlogPost[] {
         excerpt,
         coverImage: data.coverImage,
         content,
-        translated: locale === 'fr' || isTranslated || Boolean(data[`title${locale.toUpperCase()}`]),
+        // A frontmatter titleXX alone does not translate the body.
+        translated: isTranslated || locale === (BLOG_SOURCE_LOCALE_OVERRIDES[data.slug] ?? 'fr'),
+        sourceLocale: BLOG_SOURCE_LOCALE_OVERRIDES[data.slug] ?? 'fr',
       }
     })
     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
