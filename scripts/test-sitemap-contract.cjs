@@ -32,7 +32,8 @@ for (const locale of ['en', 'fr', 'de', 'it']) {
 }
 // 466 = 479 (after bb7841f) - 13: en/de/it of 4 French-body posts that only had a
 // frontmatter titleEN/DE/IT (12) + /fr/blog/ia-uk-2025 (English body, canonical /en) (1).
-const EXPECTED_ENTRIES = 466
+// 429 = 466 - 37: DE/IT template-series duplicates merged by 301 on 2026-12-09 (vercel.json).
+const EXPECTED_ENTRIES = 429
 assert.equal(entries.length, EXPECTED_ENTRIES, `Sitemap must contain ${EXPECTED_ENTRIES} entries`)
 const urls = new Set(entries.map(row => row.url))
 for (const url of [
