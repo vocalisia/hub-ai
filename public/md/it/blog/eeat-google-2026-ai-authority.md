@@ -285,7 +285,7 @@ Questo è esattamente il motivo per cui E-E-A-T è resistente agli aggiornamenti
 
 Nel 2026, con l’intelligenza artificiale che penetra in ogni aspetto della SEO, E-E-A-T diventa ancora più strategico. I marchi che costruiranno un’autentica autorità saranno quelli citati dall’intelligenza artificiale generativa, quelli che Google promuove e di cui gli utenti si fidano.
 
-Per mettere in pratica questi principi, consulta la nostra guida a [confiance et l'autorité en ligne](https://ai-due.com/article-17-confiance-ia-autorite-marque/) e scopri come [bâtir une stratégie de contenu IA qui dure](https://ai-due.com/article-18-strategie-contenu-ia-durable/) può integrare il tuo approccio E-E-A-T.
+Per mettere in pratica questi principi, consulta la nostra guida a [fiducia dei clienti online](https://ai-due.com/it/blog/customer-trust-ai-ecommerce-conversion) e scopri come [scegliere una strategia di contenuti duratura tra GEO e SEO](https://ai-due.com/it/blog/geo-vs-seo-strategy-2026) può integrare il tuo approccio E-E-A-T.
 
 ## La Nostra Rete IA — Risorse Complementari
 

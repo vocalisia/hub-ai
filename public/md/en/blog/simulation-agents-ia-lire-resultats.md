@@ -82,7 +82,7 @@ Elle peut explorer des hypothèses, mais une décision financière exige des don
 
 ## Cadrer une simulation
 
-[Contactez AI-Due](https://ai-due.com/fr/fr/contact) pour définir les profils, hypothèses, tests de sensibilité et limites d’une simulation multi-agents.
+[Contactez AI-Due](https://ai-due.com/fr/contact) pour définir les profils, hypothèses, tests de sensibilité et limites d’une simulation multi-agents.
 
 ## Pour aller plus loin
 

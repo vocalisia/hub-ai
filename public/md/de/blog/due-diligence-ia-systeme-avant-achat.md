@@ -80,7 +80,7 @@ Notez l’incertitude, son impact et la preuve demandée. Ne remplacez pas l’a
 
 ## Préparer votre revue IA
 
-[Contactez AI-Due](https://ai-due.com/fr/fr/contact) pour structurer les questions techniques et opérationnelles d’une diligence en coordination avec vos conseils spécialisés.
+[Contactez AI-Due](https://ai-due.com/fr/contact) pour structurer les questions techniques et opérationnelles d’une diligence en coordination avec vos conseils spécialisés.
 
 ## Pour aller plus loin
 

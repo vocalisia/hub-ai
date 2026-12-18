@@ -80,7 +80,7 @@ Pas toujours. Elle est utile si elle répond à un besoin de performance, contin
 
 ## Préparer votre audit
 
-[Contactez AI-Due](https://ai-due.com/fr/fr/contact) pour transformer vos risques métier en questions d’architecture, scénarios de panne et preuves à examiner.
+[Contactez AI-Due](https://ai-due.com/fr/contact) pour transformer vos risques métier en questions d’architecture, scénarios de panne et preuves à examiner.
 
 ## Pour aller plus loin
 

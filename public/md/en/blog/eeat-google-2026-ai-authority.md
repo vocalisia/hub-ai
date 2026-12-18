@@ -291,7 +291,7 @@ This is precisely why E-E-A-T is resistant to algorithmic updates — it capture
 
 In 2026, with AI seeping into every aspect of SEO, E-E-A-T becomes even more strategic. The brands that build authentic authority will be the ones that generative AI cites, that Google promotes, and that users trust.
 
-To put these principles into practice, check out our guide to [confiance et l'autorité en ligne](https://ai-due.com/article-17-confiance-ia-autorite-marque/) and learn how [bâtir une stratégie de contenu IA qui dure](https://ai-due.com/article-18-strategie-contenu-ia-durable/) can complement your E-E-A-T approach.
+To put these principles into practice, check out our guide to [building customer trust online](https://ai-due.com/en/blog/customer-trust-ai-ecommerce-conversion) and learn how [choosing a lasting content strategy between GEO and SEO](https://ai-due.com/en/blog/geo-vs-seo-strategy-2026) can complement your E-E-A-T approach.
 
 ## Our AI Network — Complementary Resources
 

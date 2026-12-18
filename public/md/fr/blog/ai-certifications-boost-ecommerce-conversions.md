@@ -200,7 +200,7 @@ La stratégie optimale combine plusieurs niveaux : les prérequis techniques (SS
 
 L'IA est à la fois le contexte qui crée le besoin de nouvelles certifications et l'outil qui facilite l'obtention et le maintien de toutes les certifications.
 
-Pour aller plus loin sur les stratégies de protection de votre présence marketplace, consultez notre analyse de la [sécurité marketplace par l'IA](https://ai-due.com/marketplace-security-ai-protection/). Et pour une vision globale de votre capital réputationnel en tant qu'e-commerçant, retrouvez notre guide sur la [réputation digitale pour les e-commerçants](https://ai-due.com/digital-reputation-ai-ecommerce-sellers/).
+Pour aller plus loin sur les stratégies de protection de votre présence marketplace, consultez notre analyse de la [sécurité marketplace par l'IA](https://ai-due.com/marketplace-security-ai-protection/). Et pour une vision globale de votre capital réputationnel en tant qu'e-commerçant, retrouvez notre guide sur la [réputation digitale pour les e-commerçants](https://ai-due.com/fr/blog/digital-reputation-ai-ecommerce-sellers).
 
 ## Notre Réseau IA — Ressources Complémentaires
 

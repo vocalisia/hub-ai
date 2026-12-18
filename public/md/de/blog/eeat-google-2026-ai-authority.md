@@ -285,7 +285,7 @@ Genau aus diesem Grund ist E-E-A-T resistent gegen algorithmische Aktualisierung
 
 Im Jahr 2026, da KI in jeden Aspekt der Suchmaschinenoptimierung Einzug hält, wird E-E-A-T noch strategischer. Die Marken, die authentische Autorität aufbauen, werden diejenigen sein, die generative KI zitiert, die Google bewirbt und denen die Nutzer vertrauen.
 
-Um diese Prinzipien in die Praxis umzusetzen, lesen Sie unseren Leitfaden zu [confiance et l'autorité en ligne](https://ai-due.com/article-17-confiance-ia-autorite-marque/) und erfahren Sie, wie [bâtir une stratégie de contenu IA qui dure](https://ai-due.com/article-18-strategie-contenu-ia-durable/) Ihren E-E-A-T-Ansatz ergänzen kann.
+Um diese Prinzipien in die Praxis umzusetzen, lesen Sie unseren Leitfaden zu [Kundenvertrauen im Onlinehandel](https://ai-due.com/de/blog/customer-trust-ai-ecommerce-conversion) und erfahren Sie, wie [eine dauerhafte Content-Strategie zwischen GEO und SEO](https://ai-due.com/de/blog/geo-vs-seo-strategy-2026) Ihren E-E-A-T-Ansatz ergänzen kann.
 
 ## Unser KI-Netzwerk — Ergänzende Ressourcen
 

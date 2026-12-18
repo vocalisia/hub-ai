@@ -197,7 +197,7 @@ Die optimale Strategie kombiniert mehrere Ebenen: technische Voraussetzungen (SS
 
 KI ist sowohl der Kontext, der den Bedarf an neuen Zertifizierungen schafft, als auch das Werkzeug, das es einfacher macht, alle Zertifizierungen zu erhalten und aufrechtzuerhalten.
 
-Weitere Informationen zu Strategien zum Schutz Ihrer Marktpräsenz finden Sie in unserer Analyse von [sécurité marketplace par l'IA](https://ai-due.com/marketplace-security-ai-protection/). Und für eine globale Vision Ihres Reputationskapitals als E-Händler finden Sie unseren Leitfaden auf [réputation digitale pour les e-commerçants](https://ai-due.com/digital-reputation-ai-ecommerce-sellers/).
+Weitere Informationen zu Strategien zum Schutz Ihrer Marktpräsenz finden Sie in unserer Analyse von [Marktplatzsicherheit mit KI](https://ai-due.com/de/blog/marketplace-security-ai-protection). Und für eine globale Vision Ihres Reputationskapitals als E-Händler finden Sie unseren Leitfaden auf [digitale Reputation für Onlinehändler](https://ai-due.com/de/blog/digital-reputation-ai-ecommerce-sellers).
 
 ## Unser KI-Netzwerk — Ergänzende Ressourcen
 
