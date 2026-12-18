@@ -44,7 +44,7 @@ Surfer excels in on-page optimization: it analyzes the first 10 results for your
 
 ### SEO-True.com (prices on request)
 
-For SMEs that want to go further on generative SEO (GEO), [SEO-True.com](https://seo-true.com/pme) offers a specialized approach that combines classic SEO optimization and optimization for AI engines. Their proprietary methodology is particularly suited to B2B SMEs targeting decision-makers who use ChatGPT and Perplexity in their purchasing process.
+For SMEs that want to go further on generative SEO (GEO), [SEO-True.com](https://seo-true.com/) offers a specialized approach that combines classic SEO optimization and optimization for AI engines. Their proprietary methodology is particularly suited to B2B SMEs targeting decision-makers who use ChatGPT and Perplexity in their purchasing process.
 
 ### Ubersuggest (from 12€/month)
 
