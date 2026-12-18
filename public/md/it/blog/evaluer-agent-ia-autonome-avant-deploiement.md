@@ -82,7 +82,7 @@ Les objectifs, appels d’outils, statuts, validations et versions utiles à l�
 
 ## Tester un agent avant ouverture
 
-[Contactez AI-Due](https://ai-due.com/fr/fr/contact) pour construire une matrice de scénarios et de permissions adaptée à votre agent autonome.
+[Contactez AI-Due](https://ai-due.com/fr/contact) pour construire une matrice de scénarios et de permissions adaptée à votre agent autonome.
 
 ## Pour aller plus loin
 

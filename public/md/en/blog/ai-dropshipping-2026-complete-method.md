@@ -199,7 +199,7 @@ Dropshipping 2026 is the convergence between the accessibility of the e-commerce
 
 The key to success is not to look for shortcuts. AI accelerates and optimizes, it does not replace strategic thinking, the quality of the customer experience and rigor in the selection of products and suppliers.
 
-To complete your strategy, find out how to [les stratégies de vente en ligne des meilleurs performers intègrent l'IA](https://ai-due.com/sell-online-2026-ai-strategies/). And if you want to delve deeper into the reputation and personal branding dimension essential to sustainable dropshipping, consult our guide on [réputation digitale pour les e-commerçants](https://ai-due.com/digital-reputation-ai-ecommerce-sellers/).
+To complete your strategy, find out how to [build an online sales strategy with AI](https://ai-due.com/en/blog/sell-online-2026-ai-strategies). And if you want to delve deeper into the reputation and personal branding dimension essential to sustainable dropshipping, consult our guide on [digital reputation for online sellers](https://ai-due.com/en/blog/digital-reputation-ai-ecommerce-sellers).
 
 ## Our AI Network — Complementary Resources
 

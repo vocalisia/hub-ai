@@ -80,7 +80,7 @@ Le signal synthétique ne constitue pas un conseil ni une garantie. Une décisio
 
 ## Explorer un scénario synthétique
 
-[Contactez AI-Due](https://ai-due.com/fr/fr/contact) pour cadrer une question, ses agents, ses sensibilités et la manière prudente de restituer les résultats.
+[Contactez AI-Due](https://ai-due.com/fr/contact) pour cadrer une question, ses agents, ses sensibilités et la manière prudente de restituer les résultats.
 
 ## Pour aller plus loin
 

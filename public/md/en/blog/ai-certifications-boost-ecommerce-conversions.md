@@ -204,7 +204,7 @@ The optimal strategy combines several levels: technical prerequisites (SSL, GDPR
 
 AI is both the context that creates the need for new certifications and the tool that makes it easier to obtain and maintain all certifications.
 
-To go further on strategies to protect your marketplace presence, consult our analysis of [sécurité marketplace par l'IA](https://ai-due.com/marketplace-security-ai-protection/). And for a global vision of your reputational capital as an e-retailer, find our guide on [réputation digitale pour les e-commerçants](https://ai-due.com/digital-reputation-ai-ecommerce-sellers/).
+To go further on strategies to protect your marketplace presence, consult our analysis of [marketplace security with AI](https://ai-due.com/en/blog/marketplace-security-ai-protection). And for a global vision of your reputational capital as an e-retailer, find our guide on [digital reputation for online sellers](https://ai-due.com/en/blog/digital-reputation-ai-ecommerce-sellers).
 
 ## Our AI Network — Complementary Resources
 

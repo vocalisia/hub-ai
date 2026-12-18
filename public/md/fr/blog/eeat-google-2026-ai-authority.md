@@ -291,7 +291,7 @@ C'est précisément pour cette raison que l'E-E-A-T résiste aux mises à jour a
 
 En 2026, avec l'IA qui s'infiltre dans tous les aspects du SEO, l'E-E-A-T devient encore plus stratégique. Les marques qui bâtissent une autorité authentique seront celles que les IA génératives citent, que Google met en avant, et que les utilisateurs font confiance.
 
-Pour mettre en pratique ces principes, consultez notre guide sur la [confiance et l'autorité en ligne](https://ai-due.com/article-17-confiance-ia-autorite-marque/) et découvrez comment [bâtir une stratégie de contenu IA qui dure](https://ai-due.com/article-18-strategie-contenu-ia-durable/) pour compléter votre approche E-E-A-T.
+Pour mettre en pratique ces principes, consultez notre guide sur la [confiance des clients en ligne](https://ai-due.com/fr/blog/customer-trust-ai-ecommerce-conversion) et découvrez comment [choisir une stratégie de contenu durable entre GEO et SEO](https://ai-due.com/fr/blog/geo-vs-seo-strategy-2026) pour compléter votre approche E-E-A-T.
 
 ## Notre Réseau IA — Ressources Complémentaires
 

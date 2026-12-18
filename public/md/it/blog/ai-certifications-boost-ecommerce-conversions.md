@@ -198,7 +198,7 @@ La strategia ottimale combina diversi livelli: prerequisiti tecnici (SSL, confor
 
 L’intelligenza artificiale è sia il contesto che crea la necessità di nuove certificazioni, sia lo strumento che rende più semplice ottenere e mantenere tutte le certificazioni.
 
-Per approfondire le strategie per proteggere la tua presenza sul mercato, consulta la nostra analisi di [sécurité marketplace par l'IA](https://ai-due.com/marketplace-security-ai-protection/). E per una visione globale del tuo capitale reputazionale come rivenditore elettronico, trova la nostra guida su [réputation digitale pour les e-commerçants](https://ai-due.com/digital-reputation-ai-ecommerce-sellers/).
+Per approfondire le strategie per proteggere la tua presenza sul mercato, consulta la nostra analisi di [sicurezza dei marketplace con l'IA](https://ai-due.com/it/blog/marketplace-security-ai-protection). E per una visione globale del tuo capitale reputazionale come rivenditore elettronico, trova la nostra guida su [reputazione digitale per chi vende online](https://ai-due.com/it/blog/digital-reputation-ai-ecommerce-sellers).
 
 ## La Nostra Rete IA — Risorse Complementari
 
