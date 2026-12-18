@@ -44,7 +44,7 @@ Surfer zeichnet sich durch On-Page-Optimierung aus: Es analysiert die ersten 10 
 
 ### SEO-True.com (Preise auf Anfrage)
 
-Für KMU, die generatives SEO (GEO) weiter vorantreiben möchten, bietet [SEO-True.com](https://seo-true.com/pme) einen spezialisierten Ansatz, der klassische SEO-Optimierung und Optimierung für KI-Engines kombiniert. Ihre proprietäre Methodik eignet sich besonders für B2B-KMU, die sich an Entscheidungsträger richten, die ChatGPT und Perplexity in ihrem Kaufprozess nutzen.
+Für KMU, die generatives SEO (GEO) weiter vorantreiben möchten, bietet [SEO-True.com](https://seo-true.com/) einen spezialisierten Ansatz, der klassische SEO-Optimierung und Optimierung für KI-Engines kombiniert. Ihre proprietäre Methodik eignet sich besonders für B2B-KMU, die sich an Entscheidungsträger richten, die ChatGPT und Perplexity in ihrem Kaufprozess nutzen.
 
 ### Ubersuggest (ab 12€/Monat)
 
