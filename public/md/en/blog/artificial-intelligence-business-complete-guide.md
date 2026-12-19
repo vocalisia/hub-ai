@@ -1,241 +1,209 @@
-# Artificial Intelligence and Business: The Complete Guide for Entrepreneurs in 2026 | AI-Due
+# AI for Business: How to Use Artificial Intelligence in 2026 | AI-Due
 
-> Complete AI and business guide 2026: definitions, AI types, use cases by department, expected ROI and steps to get started.
+> How to use AI for business: where to start, examples by department, ready-to-copy prompts, a 30-day pilot plan and a simple way to check if it pays off.
 
 Source: https://ai-due.com/en/blog/artificial-intelligence-business-complete-guide
 
 ---
 
-> **In short:** In just a few years, artificial intelligence has become one of the most discussed — and most misunderstood — topics in the business world. Between excessive promises, concrete use cases, and sometimes hermetic technical vocabulary, entrepreneurs often struggle to see clearly.
+> **In short:** To use AI for business, pick one repetitive task you can measure, test one tool on it for 30 days with a person checking every output, then compare the total time and the errors with your old way of working. Keep it only if the numbers improve. Good first tasks are drafting emails and content, summarising meetings, answering repeat customer questions and sorting incoming requests. Keep legal, financial and hiring decisions with a person.
 
-In just a few years, artificial intelligence has become one of the most discussed — and most misunderstood — topics in the business world. Between excessive promises, concrete use cases, and sometimes hermetic technical vocabulary, entrepreneurs often struggle to see clearly. This guide was designed to address this.
+AI for business is no longer a niche topic. In 2026, **32.5% of EU enterprises** with 10 or more staff used at least one AI technology, up 12.6 points in a year, according to [Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises). The gap by size is wide: 28.8% of small firms against 70.8% of large ones.
 
-Together we will cover the fundamentals of AI applied to business, the types of solutions available, the priority use cases by department, the expected ROIs, and the concrete steps to get started. A reference article to keep in your favorites.
+Using a tool is not the same as gaining from it. This guide shows what AI can do for a business, where to start, what to type, and how to check that it is worth keeping.
 
-## Understanding AI applied to business: the essential basics
+## What is AI in business?
 
-### What is artificial intelligence, really?
+AI in business means using software that learns from data or works with language to write, sort, predict or act, so that people spend less time on routine work. Three types matter in practice.
 
-Artificial intelligence refers to computer systems capable of accomplishing tasks that would normally require human intelligence: understanding natural language, recognizing patterns in data, making decisions, generating content, interacting in a natural way.
+| Type of AI | What it does | Business example | Main risk |
+|---|---|---|---|
+| Generative AI | Writes text, images or code from an instruction | First draft of a proposal or a product page | Confident but wrong statements |
+| Predictive AI | Finds patterns in past data and estimates what comes next | Sales forecast, unusual payment alert | Poor data gives poor forecasts |
+| AI agents | Carry out several steps in your tools | Read a request, update the CRM, prepare a reply | Acts on a mistake without anyone noticing |
 
-What has changed radically over the last 3 years is the **generalization** of these capabilities. AI is no longer confined to very specific tasks (a recommendation algorithm, an anomaly detection model). Current foundation models — like GPT-4, Claude, Gemini — are versatile systems capable of reasoning about open problems, understanding the context, and adapting their responses to new situations.
+If you are starting, begin with generative AI. It needs no integration and you can judge the result yourself. Agents come later, once the process is clear. Our [comparison of AI agents and chatbots](/en/blog/ai-agents-vs-chatbots-comparison-2026) explains the difference.
 
-### The three big families of AI for businesses
+## How to use AI for business in 6 steps
 
-**1. Generative AI**
-It creates new content: text, image, audio, video, code. It is the most visible family since 2023. Its business applications: writing marketing content, generating reports, creating visuals, assisted software development.
+### 1. Choose one task, not a tool
 
-**2. Analytical AI**
-It analyzes data to extract patterns, make predictions, or detect anomalies. Applications: sales forecasting, customer behavior analysis, fraud detection, predictive maintenance.
+List the tasks your team repeats every week. Give each one a yes or no on these four questions:
 
-**3. Agentic AI**
-The newest and most transformative. It combines language understanding, reasoning, and the ability to act: an AI agent can browse the web, send emails, update a CRM, schedule meetings — autonomously. The [agents-ia.pro](https://agents-ia.pro/) platform specializes in the deployment of agents of this type for French-speaking SMEs.
+- Does it happen often, at least weekly?
+- Does it follow a similar pattern each time?
+- Can a person check the result quickly?
+- Would a mistake be easy to correct?
 
-## AI by department: use cases and expected ROI
+Start with a task that gets four yeses. Replying to common questions usually passes. Approving a loan or rejecting a candidate does not.
 
-### Sales and business development
+### 2. Measure how it works today
 
-Sales teams can evaluate AI for prospect research, qualification and meeting follow-up. Measure costs and outcomes on the selected workflow.
+Time the task ten times before you change anything. Write down the average minutes, the number of corrections and who does it. Without this starting point, you cannot know whether AI helped.
 
-**Qualified lead generation**
-AI can assist with prospect research and qualification. A solution such as [lead-gene.com](https://lead-gene.com/) addresses this stage of prospecting; assess the data sources, scoring rules and results on your own use case.
+### 3. Set the data rules first
 
-**Scoring and automatic qualification**
-AI agents can help qualify inbound leads, collect information and prioritize prospects for salespeople. Any effect on conversion depends on lead quality, the qualification rules and how the team uses the results.
+Decide what staff may paste into the tool. A simple rule works well: public information is fine, internal information only in an approved business account, and personal, medical, banking or confidential client data only after a privacy review.
 
-**Sales assistance in meetings**
-AI tools can assist with meeting transcripts, summaries and follow-up actions. Measure the time spent producing and checking these outputs on your own tasks.
+Before you approve a tool, check where data is stored, how long it is kept, whether it is used to train models and how you can delete it.
 
-**What to measure:** Cost per qualified lead, conversion rate and time spent per salesperson, before and after a limited pilot. Include setup and operating costs.
+### 4. Write one good instruction and reuse it
 
-### Marketing and communications
+Most weak results come from vague requests. A useful instruction has five parts: role, context, task, limits and format. You will find examples to copy below.
 
-AI is transforming content production, communications personalization and advertising campaign optimization.
+### 5. Run a 30-day pilot
 
-**Content generation at scale**
-Generative AI can assist with drafts of blog posts, product sheets, emails, social posts and video scripts. Output quality and time saved depend on the task, editorial review and how the team uses the tool.
+Two or three people, one task, one tool. A person reads every output before it leaves the company. Log the time spent, including the time spent checking.
 
-**SEO and organic visibility**
-Natural referencing is undergoing a profound change with the advent of generative engines. It is no longer enough to be well positioned on Google: you must be cited by ChatGPT, Perplexity, and Google's AI Overviews. Solutions like [seo-true.com](https://seo-true.com/) allow you to audit and optimize your presence in these new traffic sources — a strategic issue for any company that focuses on digital.
+### 6. Decide with the numbers
 
-**Campaign customization**
-AI tools can help personalize messages, offers, channels and timing. Compare engagement with a relevant baseline; an improvement is not automatic.
+After 30 days, keep, change or stop. Stopping a pilot that does not work is a good result: it cost you a month instead of a year.
 
-**What to measure:** Content production and review time, campaign costs, ROAS and engagement on comparable work. Output volume alone does not establish a financial return.
+## AI applications in business, by department
 
-### Customer service and support
+Among EU firms that already use AI, the two most common purposes in 2026 were marketing or sales (41.2%) and business administration or management (40.0%), [according to Eurostat](https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Use_of_artificial_intelligence_in_enterprises). Logistics came last at 7.9%.
 
-This is one of the most mature areas in terms of AI adoption, with well-documented results.
+| Department | Good first use | What to measure | Keep with a person |
+|---|---|---|---|
+| Sales | Summarise calls, prepare follow-up emails | Minutes per follow-up, reply rate | Prices, promises, contract terms |
+| Marketing | Outlines, first drafts, variations of one message | Time to publish, corrections per page | Facts, figures, customer quotes |
+| Customer service | Draft replies from your own help pages | Time to resolve, reopened requests | Complaints, refunds, sensitive cases |
+| Administration | Meeting notes, document summaries, sorting email | Minutes saved after checking | Final version of official documents |
+| Finance | Match invoices, flag unusual lines | Errors found, time to close the month | Approvals, payments, tax filings |
+| HR | Draft job ads and onboarding guides | Time to prepare, questions from new staff | Selecting or rejecting candidates |
 
-**Chatbots and conversational agents**
-LLM-based chatbots can handle some customer requests, such as order tracking or FAQs. The share they can resolve depends on the available knowledge, request complexity and escalation rules.
+### Sales
 
-**AI voice agents**
-Voice agents can assist with some inbound calls. Evaluate voice quality, customer satisfaction and human handoff on the intended use case. [vocalis.pro](https://vocalis.pro/) specializes in the deployment of these voice agents for French-speaking companies, with turnkey solutions adapted to many sectors.
+AI is most useful before and after the conversation: researching a company, summarising a call, writing the follow-up. It can also help sort incoming leads, provided your criteria are written down. See our guide to [AI lead generation methods](/en/blog/ai-lead-generation-methods-2026).
 
-**Sentiment analysis and continuous improvement**
-AI systems analyze customer sentiment in conversations in real time (satisfaction, frustration, risk of churn) and alert supervisors of critical cases. They also generate automatic reports on the most frequent reasons for contact, allowing continuous improvement of products and processes.
+### Marketing
 
-**What to measure:** Cost per resolved request, escalation rate, response quality and customer satisfaction. Check these together rather than assuming that automation reduces costs or improves NPS.
+Use AI for structure and first drafts, then add what only you have: your prices, your cases, your photos, your opinion. Text that any competitor could have generated gives readers no reason to choose you. Search is changing too, as our [AI SEO guide](/en/blog/ai-seo-2026-complete-guide) explains.
 
-### Human resources
+### Customer service
 
-AI is starting to transform HR processes, from sourcing to skills development.
+This is the area with some of the strongest evidence. A study of 5,179 support agents, [published by the NBER](https://www.nber.org/papers/w31161), found that an AI assistant raised the number of issues resolved per hour by 14% on average. New and less skilled agents gained 34%, while experienced agents saw little change.
 
-**AI-assisted recruitment**
-Sorting resumes, analyzing LinkedIn profiles, generating job descriptions, scheduling interviews, screening candidates — all time-consuming tasks that AI can automate or significantly speed up.
+In that study the assistant helped human agents. It did not replace them. Read the result as a reason to equip your team first, not as a promise for a fully automated chatbot. For phone calls, see how a [voice AI agent handles incoming calls](/en/blog/vocal-ai-agent-call-automation).
 
-**Onboarding and training**
-AI systems generate personalized onboarding paths, create training content adapted to the profile of each employee, and facilitate access to internal information via conversational agents.
+## AI prompts for business you can copy
 
-**Performance analysis and well-being**
-AI tools analyze weak signals (communication patterns, workload, sentiment in exchanges) to identify employees at risk of burnout or departure, allowing managers to intervene upstream.
+Replace the words in brackets. Always add the source text: the tool should work from your facts, not guess them.
 
-**What to measure:** Recruitment time, retention and training costs against a documented baseline. Results depend on the role, data quality and how the process is implemented.
+**Customer reply**
 
-### Finance and accounting
+> You work in customer service at [company]. Using only the policy below, draft a reply to this message in under 120 words, in a calm tone. If the policy does not answer the question, write "needs a person" and say what is missing. Policy: [text]. Message: [text].
 
-AI automates low-value, repetitive tasks and strengthens analytical capabilities.
+**Meeting summary**
 
-**Automation of current accounting**
-Automatic invoice entry, bank reconciliation, generation of accounting entries, automatic account matching — tasks that used to mobilize entire teams can now be largely automated.
+> Summarise these notes in three lists: decisions, actions with owner and date, open questions. Do not add anything that is not in the notes. Write "not stated" when an owner or date is missing. Notes: [text].
 
-**Financial forecasting and modeling**
-AI models analyze historical data to generate cash flow forecasts, simulate budget scenarios, and alert on risks of overruns.
+**Sales follow-up**
 
-**Fraud detection**
-Anomaly detection algorithms analyze transactions in real time and flag suspicious behavior with much greater accuracy than manual checks.
+> Draft a follow-up email to [role] after the call below. Mention the two problems they described in their own words, propose one next step and do not promise a price, a date or a result. Call notes: [text].
 
-**What to measure:** Processing and review time, error rates and forecast accuracy against a defined baseline. Include integration and checking costs.
+**Checking a document**
 
-## How to get started: practical steps
+> List every figure, date and claim in this text in a table, with a column "source in the text" and a column "to verify". Do not correct anything. Text: [text].
 
-Our detailed article on the [guide des agents IA autonomes](https://ai-due.com/autonomous-ai-agents-complete-guide-2026/) covers the technical aspects in depth. Here is a strategic summary to guide your approach.
+The last one is worth keeping next to every other use: it shows you what to verify before you publish or send.
 
-### Phase 1: Education and benchmarking (1-2 weeks)
+## Does AI pay off? A simple calculation
 
-First of all, train yourself and your key teams. No need to become a technical expert: understanding the general capabilities of the tools, their limitations, and the use cases that make sense for your sector is sufficient.
+Count the checking time, not only the writing time:
 
-Benchmark 2 to 3 tools for your priority use case. Most offer free trials or demos. Involve future users in this phase.
+**Net minutes saved = old time − (time with AI + checking time + correction time)**
 
-### Phase 2: Pilot on a use case (4-6 weeks)
+Here is a made-up example. A reply used to take 12 minutes. With AI it takes 3 minutes to produce, 4 to check and 1 to correct. The net saving is 4 minutes, not 9. At 100 replies a month, that is 400 minutes, a little under 7 hours. Compare the value of those hours with the subscription, the set-up and the training.
 
-Choose a use case with high potential ROI and low deployment complexity. Define your success metrics before you get started. Throw over a limited area.
+If checking takes as long as writing, the task is a poor fit or the instruction needs work.
 
-The most common mistakes to avoid:
+Keep expectations realistic. In the UK government's [AI adoption research](https://www.gov.uk/government/publications/ai-adoption-research/ai-adoption-research), based on interviews from early 2025, most businesses using AI reported higher workforce productivity, but most had not yet seen a change in revenue. Time saved only becomes money when you decide what to do with it.
 
-- Want to automate everything at the same time
+## AI tips for small business owners
 
-- Neglecting the quality of input data
+You do not need a data team. EU figures show that most firms using AI rely on ready-made software: 64.1% use closed-source tools, and only 17.8% build with their own staff.
 
-- Underestimate the importance of change management
+- **Start with software you already pay for.** Your email, office or accounting tool may include AI features.
+- **Name one person in charge.** They keep the approved instructions and the list of allowed tools.
+- **Write your knowledge down first.** AI answers badly when your prices, policies and processes exist only in someone's head.
+- **Use one tool for a month before adding another.** Several overlapping subscriptions hide what really works.
+- **Plan the exit.** Check that you can export your data before you depend on a service.
 
-- Not defining clear metrics before deployment
+For tool ideas, see our list of [AI tools for businesses](/en/blog/11-essential-ai-tools-businesses-2026).
 
-### Phase 3: Deployment and generalization (2-3 months)
+## AI tips for professionals
 
-If the pilot is successful, deploy gradually. Document uses, create practical guides, train all users. Implement a continuous feedback system to improve prompts and configurations.
+If you work alone or in a client business such as law, accounting or consulting, the order of work matters more than the tool.
 
-### Phase 4: Extension and optimization (month 4 and beyond)
+1. Remove names and identifying details before using any text.
+2. Ask for a structure or a list of questions, not for a final opinion.
+3. Verify every reference at its source. AI tools can invent quotes, cases and links.
+4. Keep the final judgement and the signature yours.
+5. Tell the client when AI played a real part in the work, if your rules or contract require it.
 
-Identify your next use case. Gradually build your AI stack. Regularly evaluate new solutions that emerge — the market is evolving very quickly in 2026.
+## Risks and rules to know before you start
 
-## Choosing the right tools: selection criteria
+**You answer for what your chatbot says.** In 2024, a Canadian tribunal ordered Air Canada to compensate a customer who had relied on wrong information from its website chatbot. The airline had argued that the chatbot was responsible for its own actions, [the BBC reported](https://www.bbc.com/travel/article/20240222-air-canada-chatbot-misinformation-what-travellers-should-know). Limit a chatbot to content you have approved and offer a clear way to reach a person.
 
-Faced with the abundance of solutions, how to choose? Here are the essential criteria.
+**EU rules already apply.** The [European Commission's timeline](https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai) gives these dates for the AI Act:
 
-**GDPR compliance and data localization**
-Priority for European companies. Check where your data is stored and processed. Favor solutions with European hosting or solid contractual guarantees.
+| Date | What applies |
+|---|---|
+| 2 February 2025 | Banned practices and AI literacy obligations |
+| 2 August 2026 | The Act becomes generally applicable, with exceptions |
+| 2 December 2027 | High-risk uses in sensitive areas, such as employment |
+| 2 August 2028 | High-risk AI built into regulated products |
 
-**Integration with your existing stack**
-The tool must integrate with your current software (CRM, ERP, email platform, etc.) via APIs or native connectors. An isolated solution creates more friction than it eliminates.
+[Article 50](https://artificialintelligenceact.eu/article/50/) also sets transparency duties: people must be informed that they are dealing with an AI system, unless it is obvious. If you use AI in hiring, credit or health, get legal advice before you start.
 
-**Ease of handling**
-Evaluate the learning curve. For teams without a tech profile, no-code solutions or with intuitive interfaces are preferred.
+**Use a framework if you grow.** The [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework) is voluntary and works for any sector. For a small company, a one-page register is enough to begin: tool, task, data used, person in charge, last check.
 
-**Support and accompaniment**
-Especially for your first deployments, the quality of support is decisive. Favor publishers who offer onboarding support.
+## A 30-day plan to implement AI in your business
 
-**Price scalability**
-Verify that the pricing model is compatible with your growth. Some solutions become very expensive at scale.
+| Week | What to do | What you should have at the end |
+|---|---|---|
+| 1 | Choose the task, time it ten times, set the data rules | A starting point and one page of rules |
+| 2 | Pick one tool, write the instruction, test on 20 past cases | A tested instruction and a list of errors |
+| 3 | Use it on real work, with a person checking every output | A log of time, checks and corrections |
+| 4 | Compare with week 1 and decide | A written decision: keep, change or stop |
 
-## Pitfalls to absolutely avoid
+The 20 past cases in week 2 are the step most teams skip. You already know the right answers, so mistakes show up before a customer sees them. When you are ready for the next stage, read how to [transform a business with AI](/en/blog/transform-business-ai-2026-guide) or plan your first [autonomous AI agent](/en/blog/autonomous-ai-agents-complete-guide-2026).
 
-**AI as a gadget rather than a strategic lever**
-AI deployed without a clear business objective generates costs without ROI. Each tool must respond to a specific and measurable problem.
+## Five mistakes to avoid
 
-**Blind trust in AI outputs**
-LLMs can hallucinate, make mistakes, lack context. Always implement human validation workflows for critical content (legal communications, financial data, medical opinions).
+1. **Automating a broken process.** Fix the steps first, or you will produce errors faster.
+2. **Starting with the most visible project.** A public chatbot is harder than internal meeting notes.
+3. **Measuring volume.** Fifty articles nobody reads are not a result.
+4. **Giving an agent full access.** Start with read-only access, then allow one action at a time.
+5. **Leaving out the team.** The people who do the task know its exceptions.
 
-**Neglect of security**
-Never enter sensitive data (business secrets, customer personal data, confidential financial information) into unsecured AI tools or the data processing of which you do not control.
+## FAQ
 
-**The absence of governance**
-Define clear rules of use for your teams: what data can enter into which tools, what AI content requires human validation, how to report problems.
+### How can I use AI in my business today?
 
-## AI SEO: a visibility lever not to be neglected
+Take one email you answer every week, paste your own policy and the customer's message into an approved AI tool, and ask for a draft. Check it, correct it and note the time. That small test tells you more than a product demo.
 
-For businesses focusing on digital, our comprehensive guide to the [SEO IA en 2026](https://ai-due.com/ai-seo-2026-complete-guide/) is a must-read. SEO in the era of generative engines obeys new rules that your competitors are already starting to master.
+### What is the best AI for business?
 
-## FAQ — Artificial intelligence and business
+There is no single best tool. Choose by task, by the software you already use and by the data you handle. Test two tools on the same 20 real cases and compare errors and checking time.
 
-**Can AI replace my employees?**
-For the vast majority of complex tasks requiring creativity, interpersonal skills, and contextual judgment: no. AI excels at automating repetitive tasks and increasing human productivity. The objective is to free your teams for missions with higher added value.
+### Is AI worth it for a small business?
 
-**What budget should be planned for an SME?**
-Between €200 and €2,000/month for an AI stack covering essential use cases (content generation, customer service, prospecting). The time needed to recover the investment depends on the use case, total costs, adoption and measured benefits; no general payback period is established here.
+It can be, for frequent tasks that are quick to check. It is rarely worth it for rare tasks, or when verifying the answer takes as long as writing it. A 30-day pilot gives you the answer for your own case.
 
-**Is AI suitable for all sectors?**
-Yes, with varying levels of maturity depending on the industry. The most advanced sectors are digital, retail, finance and professional services. More traditional sectors are quickly catching up.
+### What budget should be planned for an SME?
 
-**How to measure the success of an AI deployment?**
-Define KPIs before deployment: time saved on a task, cost per lead, customer satisfaction rate, volume of content produced. Measure before/after over at least 4 weeks.
+Between €200 and €2,000/month for an AI stack covering essential use cases (content generation, customer service, prospecting). Add the time needed for set-up, training and checking. The time needed to recover the investment depends on your own use case.
 
-**Is AI safe for business data?**
-It depends on the solutions chosen. Systematically check the data processing conditions, GDPR certification, and data retention policy. Some solutions offer an enhanced privacy mode where your data is not used for training models.
+### Can AI replace my employees?
 
-## Conclusion: AI, your most powerful competitive lever in 2026
+AI handles tasks, not whole jobs. In the customer support study above, it helped people work faster, and the largest gains went to less experienced staff. Judgement, exceptions and client relationships still need a person.
 
-Artificial intelligence applied to business is no longer a futuristic subject. It is an operational reality that redistributes the competitiveness cards in all sectors. Entrepreneurs who understand its capabilities, choose the right use cases, and deploy methodically are building lasting benefits today.
+### Is AI safe for business data?
 
-This guide has given you the fundamentals. The next step: identify your first use case, test a solution for 30 days, measure the results, and make an informed decision. AI doesn't wait for your competitors, either.
+It depends on the tool, the contract and the settings. Check storage location, retention, use for training and deletion. Do not paste personal or confidential data into a free consumer account.
 
-Explore the specialized resources of our network — autonomous agents, voice AI, lead generation, generative SEO — to deepen each dimension of this transformation and build your competitive advantage, brick by brick.
+## Sources and method
 
-## Our AI Network — Complementary Resources
-
-- 🤖 [agents-ia.pro](https://agents-ia.pro/) — *Autonomous AI Agents & Agentic AI*
-
-- 💬 [agentic-whatsup.com](https://agentic-whatsup.com/) — *WhatsApp AI Agents & conversational marketing*
-
-- 🎙️ [vocalis.pro](https://vocalis.pro/) — *Vocal AI Agent & call automation*
-
-- 🔊 [vocalis-ai.org](https://vocalis-ai.org/) — *Professional AI vocal platform*
-
-- 🎯 [lead-gene.com](https://lead-gene.com/) — *AI lead generation*
-
-- 🔍 [seo-true.com](https://seo-true.com/) — *AI SEO & generative search ranking*
-
-- 📝 [vocalis.blog](https://vocalis.blog/) — *Voice SEO blog & AI audio content*
-
-- 🇨🇭 [iapmesuisse.ch](https://iapmesuisse.ch/) — *AI marketing for Swiss SMEs*
-
-- ✅ [trustly-ai.com](https://trustly-ai.com/) — *Digital trust & E-E-A-T*
-
-- 🔐 [trust-vault.com](https://trust-vault.com/) — *Marketplace security & AI protection*
-
-- 📦 [master-seller.fr](https://master-seller.fr/) — *Online selling training & AI dropshipping*
-
-- 🚗 [tesla-mag.ch](https://tesla-mag.ch/) — *Tech innovation & automotive AI*
-
-- 🌸 [woman-cute.com](https://woman-cute.com/) — *Beauty & lifestyle powered by AI*
-
-S
-
-Sebastien
-
-Hub AI - Expert IA
-
-[Retour au blog](https://ai-due.com/en/blog)
-
-<!-- geo-md-snapshot -->
+Figures were checked on 19 December 2026 against the original pages: Eurostat (data extracted in December 2026), the NBER working paper "Generative AI at Work", the UK government's AI adoption research, the European Commission and NIST. The time-saving calculation is an illustration, not a customer result.
