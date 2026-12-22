@@ -10,6 +10,13 @@ import ReadingProgress from '@/components/ReadingProgress'
 
 export const revalidate = 86400
 
+const BLOG_UI_LABELS: Record<string, { related: string; back: string }> = {
+  fr: { related: 'Articles similaires', back: 'Retour au blog' },
+  en: { related: 'Related articles', back: 'Back to the blog' },
+  de: { related: 'Ähnliche Artikel', back: 'Zurück zum Blog' },
+  it: { related: 'Articoli correlati', back: 'Torna al blog' },
+}
+
 const markdownComponents = {
   h1: ({ node: _node, ...props }: any) => <h2 {...props} />,
   a: ({ node: _node, href, ...props }: any) => <a {...props} href={href ? canonicalHref(href) : href} />,
@@ -194,9 +201,10 @@ export default async function BlogPostPage({
   if (!post) redirectLegacySlug(params.locale, params.slug)
   if (!post) notFound()
 
-  const related = getPostsByCountry(post.geo?.country)
+  const related = getPostsByCountry(post.geo?.country, params.locale)
     .filter(p => p.slug !== post.slug)
     .slice(0, 3)
+  const labels = BLOG_UI_LABELS[params.locale] ?? BLOG_UI_LABELS.fr
   const faqItems = extractFaq(post.content)
   const howToSteps = isHowToCandidate(post) ? extractHowToSteps(post.content) : []
 
@@ -432,7 +440,7 @@ export default async function BlogPostPage({
               <section>
                 <div className="gradient-divider mb-12" />
                 <h2 className="text-2xl font-bold text-white mb-8">
-                  Articles similaires
+                  {labels.related}
                 </h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-5">
                   {related.map(r => (
@@ -468,7 +476,7 @@ export default async function BlogPostPage({
                 <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M7 16l-4-4m0 0l4-4m-4 4h18" />
                 </svg>
-                Retour au blog
+                {labels.back}
               </Link>
             </div>
           </div>
