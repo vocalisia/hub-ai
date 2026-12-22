@@ -258,6 +258,36 @@ export default async function BlogPostPage({
                 })
               }}
             />
+            {/* Schema.org BreadcrumbList */}
+            <script
+              type="application/ld+json"
+              dangerouslySetInnerHTML={{
+                __html: JSON.stringify({
+                  "@context": "https://schema.org",
+                  "@type": "BreadcrumbList",
+                  "itemListElement": [
+                    {
+                      "@type": "ListItem",
+                      "position": 1,
+                      "name": "AI-Due",
+                      "item": `https://ai-due.com/${params.locale}`
+                    },
+                    {
+                      "@type": "ListItem",
+                      "position": 2,
+                      "name": "Blog",
+                      "item": `https://ai-due.com/${params.locale}/blog`
+                    },
+                    {
+                      "@type": "ListItem",
+                      "position": 3,
+                      "name": post.title,
+                      "item": `https://ai-due.com/${params.locale}/blog/${params.slug}`
+                    }
+                  ]
+                })
+              }}
+            />
             {faqItems.length > 0 && (
               <script
                 type="application/ld+json"
