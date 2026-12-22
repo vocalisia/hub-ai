@@ -1,8 +1,11 @@
 import fs from 'fs'
 import path from 'path'
 import matter from 'gray-matter'
+import vercelConfig from '../vercel.json'
 
 const BLOG_DIR = path.join(process.cwd(), 'content/blog')
+
+const REDIRECTED_PATHS = new Set(vercelConfig.redirects.map(redirect => redirect.source))
 
 /**
  * Language of the body of the root file content/blog/<file>.mdx (default 'fr').
@@ -102,7 +105,12 @@ export function getPostsByGeo(continent?: string): BlogPost[] {
   return getAllPosts().filter(post => post.geo?.continent === continent)
 }
 
-export function getPostsByCountry(country?: string): BlogPost[] {
+/** Posts of one country that are written in `locale` and not redirected to another URL. */
+export function getPostsByCountry(country?: string, locale: string = 'fr'): BlogPost[] {
   if (!country) return []
-  return getAllPosts().filter(post => post.geo?.country === country)
+  return getAllPosts(locale).filter(post =>
+    post.translated &&
+    post.geo?.country === country &&
+    !REDIRECTED_PATHS.has(`/${locale}/blog/${post.slug}`)
+  )
 }
