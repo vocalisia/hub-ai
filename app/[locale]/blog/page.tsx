@@ -126,7 +126,7 @@ export default async function BlogPage({
                   "@type": "BlogPosting",
                   "headline": post.title,
                   "datePublished": post.date,
-                  "author": { "@type": "Person", "name": "Laurent Duplat", "url": "https://ai-due.com/about" },
+                  "author": { "@type": "Person", "name": "Laurent Duplat", "url": `https://ai-due.com/${locale}/impressum` },
                   "keywords": post.tags.join(', '),
                   "contentLocation": {
                     "@type": "Place",
