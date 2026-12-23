@@ -26,4 +26,5 @@ for (const file of ['components/BlogCard.tsx', 'components/Navbar.tsx', 'compone
   assert(fs.readFileSync(file, 'utf8').includes("from '@/components/CanonicalLink'"), `Canonical link producer missing in ${file}`)
 }
 assert(fs.readFileSync('app/[locale]/blog/[slug]/page.tsx', 'utf8').includes('href ? canonicalHref(href) : href'), 'Markdown links must share the same migration inventory')
+assert(/^\s*htmlLimitedBots: \/\.\*\/,/m.test(fs.readFileSync('next.config.js', 'utf8')), 'htmlLimitedBots must stay set so the canonical is rendered in <head>')
 console.log(JSON.stringify({ test: 'canonical-links', status: 'PASS', migratedUrls: Object.keys(targets).length, parameterPreservation: true, unrelatedUrlsPreserved: true }))

@@ -6,6 +6,9 @@ const withNextIntl = createNextIntlPlugin('./i18n.ts')
 const nextConfig = {
   outputFileTracingRoot: __dirname,
   serverExternalPackages: ['sharp'],
+  // Next streams metadata into <body> on dynamic pages; Google ignores a canonical
+  // found there. Matching every user agent keeps title and canonical in <head>.
+  htmlLimitedBots: /.*/,
   experimental: {
     // Tree-shake large packages â€” emits per-export chunks so unused
     // framer-motion features are dropped from each route bundle
