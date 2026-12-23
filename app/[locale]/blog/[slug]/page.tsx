@@ -232,7 +232,7 @@ export default async function BlogPostPage({
                   "author": {
                     "@type": "Person",
                     "name": "Laurent Duplat",
-                    "url": "https://ai-due.com/about",
+                    "url": `https://ai-due.com/${params.locale}/impressum`,
                     "sameAs": [
                       "https://www.linkedin.com/in/vocalisia/",
                       "https://x.com/VocalisAi"
@@ -333,7 +333,7 @@ export default async function BlogPostPage({
                     "author": {
                       "@type": "Person",
                       "name": "Laurent Duplat",
-                      "url": "https://ai-due.com/about"
+                      "url": `https://ai-due.com/${params.locale}/impressum`
                     },
                     "publisher": {
                       "@type": "Organization",

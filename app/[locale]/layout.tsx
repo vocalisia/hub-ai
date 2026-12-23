@@ -220,8 +220,7 @@ export default async function LocaleLayout({
                 },
                 "sameAs": [
                   "https://www.linkedin.com/company/ai-due",
-                  "https://twitter.com/ai_due_com",
-                  "https://github.com/ai-due"
+                  "https://twitter.com/ai_due_com"
                 ],
                 "contactPoint": {
                   "@type": "ContactPoint",
@@ -229,26 +228,17 @@ export default async function LocaleLayout({
                   "contactType": "customer support",
                   "availableLanguage": ["French", "English", "German", "Italian"]
                 },
-                "publishingPrinciples": "https://ai-due.com/about",
-                "ethicsPolicy": "https://ai-due.com/about",
-                "correctionsPolicy": "https://ai-due.com/contact",
-                "diversityPolicy": "https://ai-due.com/about",
-                "actionableFeedbackPolicy": "https://ai-due.com/contact"
+                "correctionsPolicy": `https://ai-due.com/${locale}/contact`,
+                "actionableFeedbackPolicy": `https://ai-due.com/${locale}/contact`
               },
               {
                 "@context": "https://schema.org",
                 "@type": "Person",
                 "@id": "https://ai-due.com/#laurent-duplat",
                 "name": "Laurent Duplat",
-                "url": "https://ai-due.com/about",
+                "url": `https://ai-due.com/${locale}/impressum`,
                 "jobTitle": "Publication Director",
                 "description": "Publication Director of AI-Due — AI architect and consultant in multi-agent systems, RAG and strategic AI integration for businesses.",
-                "image": {
-                  "@type": "ImageObject",
-                  "url": "https://ai-due.com/authors/laurent-duplat.jpg",
-                  "width": 400,
-                  "height": 400
-                },
                 "nationality": { "@type": "Country", "name": "France" },
                 "worksFor": { "@id": "https://ai-due.com/#organization" },
                 "knowsAbout": [
