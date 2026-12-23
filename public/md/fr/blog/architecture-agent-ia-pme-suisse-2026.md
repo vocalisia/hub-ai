@@ -216,9 +216,9 @@ La bonne question n'est pas "quel outil IA choisir ?", mais **quelle architectur
 
 Un agent IA bien concu n'est pas un gadget. C'est une brique operationnelle qui aide l'entreprise a traiter plus vite, mieux documenter ses decisions et reduire les taches repetitives sans perdre le controle.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

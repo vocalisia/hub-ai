@@ -136,9 +136,9 @@ La France possede tous les ingredients pour devenir un leader mondial de l'IA : 
 
 - Pour approfondir, consultez [l'IA au Royaume-Uni](https://ai-due.com/fr/blog/ia-uk-2025)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

@@ -224,11 +224,11 @@ L'architettura che scegliete oggi determinera la vostra capacita di scalare doma
 
 Leggete anche: [Architettura RAG per l'impresa](https://ai-due.com/fr/blog/architecture-rag-retrieval) e la nostra guida sulle [pipeline MLOps](https://ai-due.com/fr/blog/architecture-mlops-pipeline). Scoprite anche l'[IA generativa e le sue architetture](https://ai-due.com/fr/blog/ia-generative-architecture).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

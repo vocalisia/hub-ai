@@ -256,11 +256,11 @@ Discover our guide on [AI architecture fundamentals](https://ai-due.com/fr/blog/
 
 The future belongs to architectures where agents collaborate, learn, and improve — and Zurich is at the forefront of this revolution.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

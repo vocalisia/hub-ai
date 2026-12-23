@@ -150,11 +150,11 @@ Toronto has successfully transformed Geoffrey Hinton's academic legacy into a co
 
 - To go deeper, check out [AI and Fintech](https://ai-due.com/fr/blog/ia-fintech-banque)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

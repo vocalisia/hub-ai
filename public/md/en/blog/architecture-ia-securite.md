@@ -280,11 +280,11 @@ Estonia leads the way in cybersecurity applied to AI. For more depth, explore ou
 
 Read also: [Cloud and Hybrid Architecture for AI](https://ai-due.com/fr/blog/architecture-ia-cloud-hybrid) and our guide on [AI architecture fundamentals](https://ai-due.com/fr/blog/architecture-ia-fondamentaux). Discover also [autonomous AI agent architecture](https://ai-due.com/fr/blog/architecture-agents-autonomes) and [deploying LLMs in production](https://ai-due.com/fr/blog/architecture-llm-production).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

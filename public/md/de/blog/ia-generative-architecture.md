@@ -248,11 +248,11 @@ Das Verstaendnis dieser Architekturen ist entscheidend fuer die richtigen Techno
 
 Lesen Sie auch: [RAG-Architektur fuer Unternehmen](https://ai-due.com/fr/blog/architecture-rag-retrieval) und unseren Leitfaden zu den [Grundlagen der KI-Architektur](https://ai-due.com/fr/blog/architecture-ia-fondamentaux). Entdecken Sie ausserdem die [Voice-AI-Architektur](https://ai-due.com/fr/blog/architecture-voice-ai) und [autonome KI-Agenten](https://ai-due.com/fr/blog/agents-ia-autonomes).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

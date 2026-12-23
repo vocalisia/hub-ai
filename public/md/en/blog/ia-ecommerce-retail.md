@@ -220,11 +220,11 @@ The key to success: put the customer at the center, use AI as a lever for releva
 
 - To go deeper, check out [AI and legaltech logistics](https://ai-due.com/fr/blog/ia-juridique-legaltech)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

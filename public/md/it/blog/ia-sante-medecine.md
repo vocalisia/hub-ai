@@ -184,11 +184,11 @@ La [fiducia in questi sistemi](https://trustly-ai.com/) resta la chiave: un'IA m
 
 - Per approfondire, consulta [IA e cybersicurezza](https://ai-due.com/fr/blog/ia-cybersecurite)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

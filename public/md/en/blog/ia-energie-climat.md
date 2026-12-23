@@ -232,11 +232,11 @@ The energy transition is a collective challenge — and AI is the lever that can
 
 - To go deeper, check out [ethics and trust in AI](https://ai-due.com/fr/blog/ia-ethique-confiance)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 [Retour au blog](https://ai-due.com/en/blog)
 

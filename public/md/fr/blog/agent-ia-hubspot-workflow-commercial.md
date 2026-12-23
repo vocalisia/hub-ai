@@ -112,9 +112,9 @@ Il faut documenter les prompts, les outils, les permissions, les tests et les cr
 
 Pour fiabiliser le pipeline, poursuivez avec le [playbook RevOps HubSpot](https://ai-due.com/fr/blog/agent-ia-hubspot-playbook-revops), les [données propres dans HubSpot](https://ai-due.com/fr/blog/agent-ia-hubspot-donnees-propres) et l’[automatisation de la prospection commerciale](https://ai-due.com/fr/blog/ai-sales-prospecting-automation).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

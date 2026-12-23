@@ -241,11 +241,11 @@ Approfondite le vostre conoscenze con la nostra guida sui [fondamenti dell'archi
 
 Per approfondire, consultate l'[architettura di sicurezza IA](https://ai-due.com/fr/blog/architecture-ia-securite) e la nostra guida sulle [pipeline MLOps](https://ai-due.com/fr/blog/architecture-mlops-pipeline). Leggete anche: [IA Edge e IoT](https://ai-due.com/fr/blog/architecture-ia-edge-iot) e il [panorama IA in Svizzera](https://ai-due.com/fr/blog/ia-suisse-2025).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

@@ -240,11 +240,11 @@ Digital marketing in 2025 is **inseparable from artificial intelligence**. Compa
 
 - For a deeper dive, see [e-commerce and AI](https://ai-due.com/fr/blog/ia-ecommerce-retail)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

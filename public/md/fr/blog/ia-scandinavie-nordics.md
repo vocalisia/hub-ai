@@ -148,9 +148,9 @@ Les pays nordiques prouvent qu'un ecosysteme IA florissant ne depend pas uniquem
 
 - Pour approfondir, consultez [l'IA Edge et IoT](https://ai-due.com/fr/blog/architecture-ia-edge-iot)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

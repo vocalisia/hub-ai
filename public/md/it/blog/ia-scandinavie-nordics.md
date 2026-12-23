@@ -148,11 +148,11 @@ I paesi nordici dimostrano che un ecosistema IA fiorente non dipende unicamente 
 
 - Per approfondire, consulta [Edge IA e IoT](https://ai-due.com/fr/blog/architecture-ia-edge-iot)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

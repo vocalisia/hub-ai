@@ -258,9 +258,9 @@ Lire aussi : [Chatbots IA pour entreprises](https://ai-due.com/fr/blog/chatbot-i
 
 Devenir revendeur IA en 2025 n'est pas une mode passagere — c'est une **transformation structurelle du marche**. Les entreprises qui n'adopteront pas l'IA seront depassees, et elles ont besoin de partenaires de confiance pour les accompagner. Avec la bonne formation, un positionnement clair et un engagement envers la satisfaction client, le business de revendeur IA offre un potentiel de revenus recurrents significatif et une activite professionnelle en pleine croissance.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

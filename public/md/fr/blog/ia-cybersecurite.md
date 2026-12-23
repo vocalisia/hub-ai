@@ -220,9 +220,9 @@ L'enjeu majeur reste la [confiance](https://trustly-ai.com/) : confiance dans le
 
 - Pour approfondir, consultez [l'IA dans les pays nordiques](https://ai-due.com/fr/blog/ia-scandinavie-nordics)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

@@ -144,9 +144,9 @@ Les [PME suisses](https://iapmesuisse.ch/) qui souhaitent integrer ces innovatio
 
 - Pour approfondir, consultez [l'IA au Royaume-Uni](https://ai-due.com/fr/blog/ia-uk-2025) — la City de Londres et la fintech IA
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

@@ -220,11 +220,11 @@ Der Schluessel zum Erfolg: Den Kunden in den Mittelpunkt stellen, KI als Hebel f
 
 - Vertiefen Sie sich in [KI und Legaltech-Logistik](https://ai-due.com/fr/blog/ia-juridique-legaltech)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

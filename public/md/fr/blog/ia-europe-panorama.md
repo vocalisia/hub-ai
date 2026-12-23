@@ -154,9 +154,9 @@ L'Europe dispose de tous les atouts pour jouer un role de premier plan dans la r
 
 - Pour approfondir, consultez [l'IA dans les pays nordiques](https://ai-due.com/fr/blog/ia-scandinavie-nordics)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

@@ -136,11 +136,11 @@ La Francia possiede tutti gli ingredienti per diventare un leader mondiale dell'
 
 - Per approfondire, consultate [l'IA nel Regno Unito](https://ai-due.com/fr/blog/ia-uk-2025)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

@@ -213,9 +213,9 @@ Pour aller plus loin, découvrez comment la confiance client impacte directement
 
 - 🌸 [woman-cute.com](https://woman-cute.com/) — *Beauté & lifestyle augmentés par l'IA*
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

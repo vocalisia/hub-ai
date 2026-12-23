@@ -54,11 +54,11 @@ The Montreal ecosystem benefits from close ties with specialized AI platforms:
 
 - Discover also: [Autonomous AI agents](https://ai-due.com/fr/blog/agents-ia-autonomes)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

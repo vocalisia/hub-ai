@@ -182,11 +182,11 @@ Die Ostkuste der Vereinigten Staaten bietet ein KI-Okosystem, das komplementar z
 
 - Erfahren Sie mehr uber [KI im Vereinigten Konigreich](https://ai-due.com/fr/blog/ia-uk-2025)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

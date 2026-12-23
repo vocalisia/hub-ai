@@ -178,11 +178,11 @@ SEO in 2025 is more complex, more nuanced and more exciting than ever. Artificia
 
 - To learn more, see [AI in France 2025](https://ai-due.com/fr/blog/ia-france-2025)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

@@ -229,9 +229,9 @@ Pour continuer votre parcours, découvrez notre guide [marketing digital IA pour
 
 Pour consolider une stratégie locale, consultez le [guide du SEO avec l’IA](https://ai-due.com/fr/blog/ai-seo-2026-complete-guide), l’article sur [l’IA et le référencement naturel](https://ai-due.com/fr/blog/ai-transforms-seo-natural-referencing-2026) et les [outils IA de marketing digital](https://ai-due.com/fr/blog/ai-digital-marketing-sme-tools).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

@@ -184,11 +184,11 @@ AI in medicine is not a distant promise — it is already a reality in Swiss and
 
 - For a deeper dive, see [AI and cybersecurity](https://ai-due.com/fr/blog/ia-cybersecurite)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

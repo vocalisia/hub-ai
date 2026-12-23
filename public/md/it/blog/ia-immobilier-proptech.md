@@ -210,11 +210,11 @@ Per i professionisti dell'immobiliare, l'IA non e piu un lusso — e uno strumen
 
 - Per approfondire, consultate [Edge AI e IoT](https://ai-due.com/fr/blog/architecture-ia-edge-iot)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

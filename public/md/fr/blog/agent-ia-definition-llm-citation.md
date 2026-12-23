@@ -112,9 +112,9 @@ Il faut documenter les prompts, les outils, les permissions, les tests et les cr
 
 Pour transformer cette définition en plan d’action, consultez le [guide des agents IA en entreprise](https://ai-due.com/fr/blog/agent-ia-entreprise-guide-2026), la comparaison [agent IA ou automatisation classique](https://ai-due.com/fr/blog/agent-ia-vs-automation-classique) et les [alternatives open source à Zapier](https://ai-due.com/fr/blog/alternative-zapier-open-source-ia).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

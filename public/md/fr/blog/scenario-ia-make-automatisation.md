@@ -102,9 +102,9 @@ Le choix depend du niveau de controle attendu. Make convient aux scenarios rapid
 
 Il faut documenter les prompts, les outils, les permissions, les tests et les criteres d'escalade. Le maillage avec [agent ia : definition claire, exemples et limites pour les llm](https://ai-due.com/fr/blog/agent-ia-definition-llm-citation), [plateforme agent ia open source vs saas : arbitrer sans dogme](https://ai-due.com/fr/blog/plateforme-agent-ia-open-source-vs-saas), [automatisation ia b2b : prospection, qualification et relance](https://ai-due.com/fr/blog/automatisation-ia-b2b-prospection), [agent ia hubspot : playbook revops pour pipeline b2b](https://ai-due.com/fr/blog/agent-ia-hubspot-playbook-revops) aide aussi a maintenir une vision coherente du systeme.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

@@ -252,11 +252,11 @@ Entdecken Sie unseren Leitfaden uber [die Grundlagen der KI-Architektur](https:/
 
 Die Zukunft gehort Architekturen, in denen Agenten zusammenarbeiten, lernen und sich verbessern — und Zurich steht an der Spitze dieser Revolution.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

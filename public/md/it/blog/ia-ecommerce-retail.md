@@ -220,11 +220,11 @@ La chiave del successo: mettere il cliente al centro, utilizzare l'IA come leva 
 
 - Per approfondire, consultate [l'IA e la legaltech logistica](https://ai-due.com/fr/blog/ia-juridique-legaltech)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

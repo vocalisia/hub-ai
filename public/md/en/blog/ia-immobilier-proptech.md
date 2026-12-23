@@ -210,11 +210,11 @@ For real estate professionals, AI is no longer a luxury — it is an indispensab
 
 - For more insights, see [Edge AI and IoT](https://ai-due.com/fr/blog/architecture-ia-edge-iot)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

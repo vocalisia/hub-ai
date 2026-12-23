@@ -130,11 +130,11 @@ With its solid industrial base, universities of excellence and strong political 
 
 - To go deeper, check out [AI and Fintech](https://ai-due.com/fr/blog/ia-fintech-banque)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

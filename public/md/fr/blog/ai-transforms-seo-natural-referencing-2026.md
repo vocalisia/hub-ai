@@ -230,9 +230,9 @@ Pour approfondir les techniques spécifiques, consultez notre [guide SEO IA 2026
 
 Pour traduire ces évolutions en actions, lisez le [guide du SEO avec l’IA](https://ai-due.com/fr/blog/ai-seo-2026-complete-guide), la [stratégie SEO locale pour PME suisses](https://ai-due.com/fr/blog/ai-seo-swiss-sme-local-strategy) et le [contenu audio pour le SEO](https://ai-due.com/fr/blog/ai-vocal-content-audio-blog-seo).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

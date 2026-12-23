@@ -158,11 +158,11 @@ La Silicon Valley resta il centro di gravita indiscusso della rivoluzione IA glo
 
 - Per saperne di piu, consulta [l'IA in Europa 2025](https://ai-due.com/fr/blog/ia-europe-panorama)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

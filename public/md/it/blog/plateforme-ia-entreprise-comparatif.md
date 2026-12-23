@@ -265,11 +265,11 @@ Ce comparatif structure l'analyse en trois niveaux : les fondations LLM (modèle
 
 Pour un accompagnement dans la sélection et le déploiement d'une plateforme IA adaptée à votre contexte, consultez [Hub AI](https://ai-due.com/) — votre portail de référence pour l'intelligence artificielle en entreprise, en Suisse et en Europe. Découvrez également nos guides sur l'[architecture multi-agents](https://ai-due.com/fr/blog/architecture-ia-multi-agents) et les [agents IA autonomes](https://ai-due.com/fr/blog/agents-ia-autonomes).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

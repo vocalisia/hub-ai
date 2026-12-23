@@ -224,11 +224,11 @@ Die Architektur, die Sie heute waehlen, bestimmt Ihre Faehigkeit, morgen zu skal
 
 Lesen Sie auch: [RAG-Architektur fuer Unternehmen](https://ai-due.com/fr/blog/architecture-rag-retrieval) und unseren Leitfaden zu [MLOps-Pipelines](https://ai-due.com/fr/blog/architecture-mlops-pipeline). Entdecken Sie auch die [generative KI und ihre Architekturen](https://ai-due.com/fr/blog/ia-generative-architecture).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

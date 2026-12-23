@@ -232,9 +232,9 @@ La cle : utiliser l'IA pour **augmenter** l'humain, jamais pour le remplacer. Le
 
 - Pour approfondir, consultez [l'education et la formation par IA](https://ai-due.com/fr/blog/ia-education-formation)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

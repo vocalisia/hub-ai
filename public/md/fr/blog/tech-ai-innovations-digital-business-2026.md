@@ -252,9 +252,9 @@ Pour comprendre comment une entreprise comme Tesla pilote cette révolution IA �
 
 - 🌸 [woman-cute.com](https://woman-cute.com/) — *Beauté & lifestyle augmentés par l'IA*
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

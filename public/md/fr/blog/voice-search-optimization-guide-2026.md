@@ -256,9 +256,9 @@ Pour compléter votre stratégie, découvrez comment le [SEO IA 2026](https://ai
 
 - 🌸 [woman-cute.com](https://woman-cute.com/) — *Beauté & lifestyle augmentés par l'IA*
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

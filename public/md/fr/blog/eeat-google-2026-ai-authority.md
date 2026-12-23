@@ -321,9 +321,9 @@ Pour mettre en pratique ces principes, consultez notre guide sur la [confiance d
 
 - 🌸 [woman-cute.com](https://woman-cute.com/) — *Beauté & lifestyle augmentés par l'IA*
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

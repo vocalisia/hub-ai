@@ -234,9 +234,9 @@ Pour aller plus loin sur les stratégies de protection de votre présence market
 
 Pour renforcer une stratégie e-commerce, lisez la [méthode dropshipping IA](https://ai-due.com/fr/blog/ai-dropshipping-2026-complete-method), les [outils IA pour le marketing digital](https://ai-due.com/fr/blog/ai-digital-marketing-sme-tools) et le [guide du SEO avec l’IA](https://ai-due.com/fr/blog/ai-seo-2026-complete-guide).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

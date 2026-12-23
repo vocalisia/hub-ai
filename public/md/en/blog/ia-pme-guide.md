@@ -171,11 +171,11 @@ Digitalisation through AI is no longer a luxury — it is a necessity for SMEs t
 
 - For a deeper dive, see [AI telephony and synthetic voice](https://ai-due.com/fr/blog/voix-ia-telephonie)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

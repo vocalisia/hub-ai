@@ -156,11 +156,11 @@ Die Iberische Halbinsel beweist, dass es nie zu spaet ist, sich auf dem KI-Markt
 
 - Vertiefen Sie sich in [KI und digitales Marketing](https://ai-due.com/fr/blog/ia-marketing-digital)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 [Retour au blog](https://ai-due.com/de/blog)
 

@@ -10,11 +10,11 @@ import ReadingProgress from '@/components/ReadingProgress'
 
 export const revalidate = 86400
 
-const BLOG_UI_LABELS: Record<string, { related: string; back: string }> = {
-  fr: { related: 'Articles similaires', back: 'Retour au blog' },
-  en: { related: 'Related articles', back: 'Back to the blog' },
-  de: { related: 'Ähnliche Artikel', back: 'Zurück zum Blog' },
-  it: { related: 'Articoli correlati', back: 'Torna al blog' },
+const BLOG_UI_LABELS: Record<string, { related: string; back: string; role: string }> = {
+  fr: { related: 'Articles similaires', back: 'Retour au blog', role: 'Expert IA' },
+  en: { related: 'Related articles', back: 'Back to the blog', role: 'AI expert' },
+  de: { related: 'Ähnliche Artikel', back: 'Zurück zum Blog', role: 'KI-Experte' },
+  it: { related: 'Articoli correlati', back: 'Torna al blog', role: 'Esperto IA' },
 }
 
 const markdownComponents = {
@@ -426,11 +426,11 @@ export default async function BlogPostPage({
             <div className="mb-16 p-6 rounded-2xl bg-white/[0.02] border border-white/[0.06]">
               <div className="flex items-center gap-4">
                 <div className="w-12 h-12 rounded-full bg-gradient-to-br from-purple-600 to-cyan-500 flex items-center justify-center font-black text-white text-sm">
-                  S
+                  L
                 </div>
                 <div>
-                  <p className="text-white font-semibold">Sebastien</p>
-                  <p className="text-gray-500 text-sm">Hub AI - Expert IA</p>
+                  <p className="text-white font-semibold">Laurent Duplat</p>
+                  <p className="text-gray-500 text-sm">Hub AI - {labels.role}</p>
                 </div>
               </div>
             </div>

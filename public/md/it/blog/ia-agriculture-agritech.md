@@ -230,11 +230,11 @@ L'agricoltura di domani sara intelligente, connessa e rigenerativa — e l'IA ne
 
 - Per ulteriori approfondimenti: [Etica e fiducia nell'IA](https://ai-due.com/fr/blog/ia-ethique-confiance)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

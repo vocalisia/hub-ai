@@ -218,11 +218,11 @@ La telefonia IA rappresenta una delle applicazioni piu immediate e redditizie de
 
 - Per saperne di piu, consulta gli [agenti IA autonomi](https://ai-due.com/fr/blog/agents-ia-autonomes)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

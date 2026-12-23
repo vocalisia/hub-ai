@@ -163,9 +163,9 @@ ai-due.com et son réseau de sites satellites spécialisés sont là pour vous g
 
 Pour transformer les tendances en priorités, découvrez la [révolution de l’IA agentique](https://ai-due.com/fr/blog/agentic-ai-business-revolution), les [outils IA pour les entreprises](https://ai-due.com/fr/blog/11-essential-ai-tools-businesses-2026) et les [ressources digitales du réseau IA](https://ai-due.com/fr/blog/ai-sites-network-digital-resources).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

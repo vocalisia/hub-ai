@@ -232,11 +232,11 @@ The key: using AI to **augment** the human, never to replace them. Recruitment r
 
 - For a deeper dive, see [education and training through AI](https://ai-due.com/fr/blog/ia-education-formation)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

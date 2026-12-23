@@ -158,11 +158,11 @@ Silicon Valley remains the undisputed center of gravity of the global AI revolut
 
 - To learn more, see [AI in Europe 2025](https://ai-due.com/fr/blog/ia-europe-panorama)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

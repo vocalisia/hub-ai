@@ -224,9 +224,9 @@ Continuez votre exploration avec notre guide sur [l'E-E-A-T Google 2026](https:/
 
 Pour relier marketing et acquisition, consultez les [méthodes de génération de leads IA](https://ai-due.com/fr/blog/ai-lead-generation-methods-2026), le [guide du SEO avec l’IA](https://ai-due.com/fr/blog/ai-seo-2026-complete-guide) et les [tendances IA pour entrepreneurs](https://ai-due.com/fr/blog/ai-trends-2026-entrepreneurs).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

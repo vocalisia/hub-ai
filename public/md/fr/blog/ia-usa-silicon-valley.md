@@ -158,9 +158,9 @@ La Silicon Valley reste le centre de gravite inconteste de la revolution IA mond
 
 - Pour approfondir, consultez [l'IA en Europe 2025](https://ai-due.com/fr/blog/ia-europe-panorama)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

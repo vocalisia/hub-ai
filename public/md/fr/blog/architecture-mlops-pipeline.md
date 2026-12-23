@@ -306,9 +306,9 @@ Pour maitriser les fondations, consultez notre guide sur les [fondamentaux de l'
 
 Lire aussi : [Deployer un LLM en production](https://ai-due.com/fr/blog/architecture-llm-production) et notre guide sur l'[architecture RAG](https://ai-due.com/fr/blog/architecture-rag-retrieval). Decouvrez egalement l'[architecture Cloud et Hybrid](https://ai-due.com/fr/blog/architecture-ia-cloud-hybrid) et l'[IA pour les PME](https://ai-due.com/fr/blog/ia-pme-guide).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

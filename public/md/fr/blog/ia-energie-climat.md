@@ -232,9 +232,9 @@ La transition energetique est un defi collectif — et l'IA est le levier qui pe
 
 - Pour approfondir, consultez [l'ethique et la confiance en IA](https://ai-due.com/fr/blog/ia-ethique-confiance)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

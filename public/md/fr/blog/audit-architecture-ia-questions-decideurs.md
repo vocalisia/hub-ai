@@ -100,9 +100,9 @@ Pas toujours. Elle est utile si elle répond à un besoin de performance, contin
 
 - [CNIL — intelligence artificielle](https://www.cnil.fr/fr/intelligence-artificielle)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

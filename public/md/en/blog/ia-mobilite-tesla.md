@@ -206,11 +206,11 @@ AI is not just improving existing mobility — it is **reinventing its foundatio
 
 Also read: [AI and sustainable energy](https://ai-due.com/fr/blog/ia-energie-climat) and our guide on [Edge AI and IoT architecture](https://ai-due.com/fr/blog/architecture-ia-edge-iot).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

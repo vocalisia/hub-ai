@@ -136,11 +136,11 @@ Frankreich verfuegt ueber alle Zutaten, um ein globaler KI-Fuehrter zu werden: a
 
 - Vertiefen Sie sich in [KI im Vereinigten Koenigreich](https://ai-due.com/fr/blog/ia-uk-2025)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

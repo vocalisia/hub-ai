@@ -240,11 +240,11 @@ Digitales Marketing im Jahr 2025 ist **untrennbar mit kunstlicher Intelligenz ve
 
 - Vertiefen Sie sich in [E-Commerce und KI](https://ai-due.com/fr/blog/ia-ecommerce-retail)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

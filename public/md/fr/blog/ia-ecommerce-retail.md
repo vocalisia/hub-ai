@@ -220,9 +220,9 @@ La cle du succes : placer le client au centre, utiliser l'IA comme levier de per
 
 - Pour approfondir, consultez [l'IA et la logistique legaltech](https://ai-due.com/fr/blog/ia-juridique-legaltech)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

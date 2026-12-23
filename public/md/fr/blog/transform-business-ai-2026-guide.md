@@ -289,9 +289,9 @@ Le réseau ai-due.com est là pour vous accompagner dans chacune de ces étapes.
 
 - 🌸 [woman-cute.com](https://woman-cute.com/) — *Beauté & lifestyle augmentés par l'IA*
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

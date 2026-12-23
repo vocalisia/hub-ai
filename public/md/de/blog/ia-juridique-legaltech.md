@@ -246,11 +246,11 @@ Das Recht tritt dank kunstlicher Intelligenz in eine neue Ara ein. Von London bi
 
 - Vertiefen Sie sich in die [RAG-Architektur](https://ai-due.com/fr/blog/architecture-rag-retrieval)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

@@ -210,9 +210,9 @@ Pour les professionnels de l'immobilier, l'IA n'est plus un luxe — c'est un ou
 
 - Pour approfondir, consultez [l'IA Edge et IoT](https://ai-due.com/fr/blog/architecture-ia-edge-iot)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

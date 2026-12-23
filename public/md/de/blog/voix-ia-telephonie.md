@@ -218,11 +218,11 @@ KI-Telefonie stellt eine der unmittelbarsten und profitabelsten Anwendungen kuns
 
 - Erfahren Sie mehr uber [Autonome KI-Agenten](https://ai-due.com/fr/blog/agents-ia-autonomes)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

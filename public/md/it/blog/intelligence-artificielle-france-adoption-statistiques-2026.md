@@ -99,11 +99,11 @@ Selon une étude France Stratégie (2025), l'IA devrait :
 
 Le gouvernement a lancé en 2025 le programme **« IA & Compétences »** (450 M€) pour former 1 million de salariés aux outils IA d'ici 2027, via le CPF et les OPCO.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

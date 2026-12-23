@@ -102,11 +102,11 @@ Les objectifs, appels d’outils, statuts, validations et versions utiles à l�
 
 - [CNIL — intelligence artificielle](https://www.cnil.fr/fr/intelligence-artificielle)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

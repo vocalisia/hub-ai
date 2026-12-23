@@ -310,11 +310,11 @@ To master the foundations, see our guide on [AI architecture fundamentals](https
 
 Also read: [Deploying an LLM in production](https://ai-due.com/fr/blog/architecture-llm-production) and our guide on [RAG architecture](https://ai-due.com/fr/blog/architecture-rag-retrieval). Also discover [Cloud and Hybrid architecture](https://ai-due.com/fr/blog/architecture-ia-cloud-hybrid) and [AI for SMEs](https://ai-due.com/fr/blog/ia-pme-guide).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

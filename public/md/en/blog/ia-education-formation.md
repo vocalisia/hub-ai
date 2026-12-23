@@ -206,11 +206,11 @@ The key to success lies in an intelligent balance between technology and humanit
 
 - To go deeper, check out [AI in France 2025](https://ai-due.com/fr/blog/ia-france-2025)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

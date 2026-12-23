@@ -232,11 +232,11 @@ La chiave: usare l'IA per **potenziare** l'umano, mai per sostituirlo. Il reclut
 
 - Per approfondire, consulta [educazione e formazione tramite IA](https://ai-due.com/fr/blog/ia-education-formation)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

@@ -113,11 +113,11 @@ L'entreprise qui attend demain pour adopter les agents IA risque de se retrouver
 
 Pour construire votre feuille de route, lisez les [cas d’usage des agents IA](https://ai-due.com/fr/blog/ai-agents-business-use-cases), le [guide de l’agent IA autonome](https://ai-due.com/fr/blog/agent-ia-autonome-guide-complet) et les [agents IA en entreprise](https://ai-due.com/fr/blog/agent-ia-entreprise-guide-2026).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 [Retour au blog](https://ai-due.com/en/blog)
 

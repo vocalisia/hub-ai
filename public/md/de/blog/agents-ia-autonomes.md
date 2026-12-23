@@ -174,11 +174,11 @@ Erkunden Sie das gesamte Okosystem auf [Agents IA Pro](https://agents-ia.pro/) u
 
 *Dieser Artikel ist Teil des [Hub AI](https://ai-due.com/)-Okosystems, Ihrem Tor zur kunstlichen Intelligenz in der Schweiz, Europa und Amerika.*
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

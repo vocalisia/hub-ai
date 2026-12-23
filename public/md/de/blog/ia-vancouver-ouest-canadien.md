@@ -172,11 +172,11 @@ Vancouver und Westkanada sind fur ein **nachhaltiges Wachstum** im KI-Bereich po
 
 - Erfahren Sie mehr uber [KI und nachhaltige Energie](https://ai-due.com/fr/blog/ia-energie-climat)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

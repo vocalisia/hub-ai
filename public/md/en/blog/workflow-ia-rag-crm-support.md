@@ -92,11 +92,11 @@ Start from the workflow. Make is useful for fast scenarios, self-hosted n8n for 
 
 Document prompts, tools, permissions, tests, escalation criteria and ownership. Keep the system small before expanding it.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

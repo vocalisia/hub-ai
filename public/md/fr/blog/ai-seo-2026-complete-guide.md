@@ -225,9 +225,9 @@ La bonne nouvelle : les fondamentaux restent les mêmes que pour le bon SEO — 
 
 Pour appliquer le SEO IA, poursuivez avec la façon dont [l’IA transforme le référencement naturel](https://ai-due.com/fr/blog/ai-transforms-seo-natural-referencing-2026), la [stratégie SEO locale pour PME suisses](https://ai-due.com/fr/blog/ai-seo-swiss-sme-local-strategy) et le [contenu audio pour le SEO](https://ai-due.com/fr/blog/ai-vocal-content-audio-blog-seo).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

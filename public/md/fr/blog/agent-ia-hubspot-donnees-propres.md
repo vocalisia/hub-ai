@@ -112,9 +112,9 @@ Il faut documenter les prompts, les outils, les permissions, les tests et les cr
 
 Pour relier données et exécution commerciale, lisez le [playbook RevOps HubSpot](https://ai-due.com/fr/blog/agent-ia-hubspot-playbook-revops), le [workflow commercial avec agent IA](https://ai-due.com/fr/blog/agent-ia-hubspot-workflow-commercial) et l’[automatisation de la prospection](https://ai-due.com/fr/blog/ai-sales-prospecting-automation).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

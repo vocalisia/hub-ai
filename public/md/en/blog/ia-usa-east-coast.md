@@ -182,11 +182,11 @@ The East Coast of the United States offers an AI ecosystem complementary to Sili
 
 - To learn more, see [AI in the United Kingdom](https://ai-due.com/fr/blog/ia-uk-2025)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

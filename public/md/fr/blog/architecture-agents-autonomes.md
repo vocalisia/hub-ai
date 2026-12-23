@@ -256,9 +256,9 @@ Decouvrez notre guide sur [les fondamentaux de l'architecture IA](https://ai-due
 
 L'avenir appartient aux architectures ou les agents collaborent, apprennent et s'ameliorent — et Zurich est aux premieres loges de cette revolution.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

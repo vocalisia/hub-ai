@@ -168,11 +168,11 @@ Die einzigartige Kombination aus **Kreativitaet, industriellem Know-how und Kult
 
 - Vertiefen Sie sich in [KI und Fintech](https://ai-due.com/fr/blog/ia-fintech-banque)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 [Retour au blog](https://ai-due.com/de/blog)
 

@@ -306,11 +306,11 @@ Per padroneggiare le fondamenta, consultate la nostra guida sui [fondamentali de
 
 Leggete anche: [Deployment di un LLM in produzione](https://ai-due.com/fr/blog/architecture-llm-production) e la nostra guida sull'[architettura RAG](https://ai-due.com/fr/blog/architecture-rag-retrieval). Scoprite anche l'[architettura Cloud e Hybrid](https://ai-due.com/fr/blog/architecture-ia-cloud-hybrid) e l'[IA per le PMI](https://ai-due.com/fr/blog/ia-pme-guide).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

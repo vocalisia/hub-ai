@@ -287,11 +287,11 @@ Das ai-due.com-Netzwerk steht Ihnen bei jedem dieser Schritte zur Seite. Ganz gl
 
 - 🌸 [woman-cute.com](https://woman-cute.com/) — *Beauty & Lifestyle mit KI*
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 [Retour au blog](https://ai-due.com/de/blog)
 

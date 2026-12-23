@@ -156,9 +156,9 @@ La peninsule iberique prouve qu'il n'est jamais trop tard pour se positionner su
 
 - Pour approfondir, consultez [l'IA et le marketing digital](https://ai-due.com/fr/blog/ia-marketing-digital)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

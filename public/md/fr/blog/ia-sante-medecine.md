@@ -184,9 +184,9 @@ La [confiance dans ces systemes](https://trustly-ai.com/) reste la cle : une IA 
 
 - Pour approfondir, consultez [l'IA et la cybersecurite](https://ai-due.com/fr/blog/ia-cybersecurite)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

@@ -252,11 +252,11 @@ Scoprite la nostra guida sui [fondamenti dell'architettura IA](https://ai-due.co
 
 Il futuro appartiene alle architetture in cui gli agenti collaborano, imparano e migliorano — e Zurigo e in prima linea in questa rivoluzione.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

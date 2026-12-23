@@ -108,9 +108,9 @@ Le choix depend du niveau de controle attendu. Make convient aux scenarios rapid
 
 Il faut documenter les prompts, les outils, les permissions, les tests et les criteres d'escalade. Le maillage avec [agent ia hubspot : playbook revops pour pipeline b2b](https://ai-due.com/fr/blog/agent-ia-hubspot-playbook-revops), [workflow ia : observabilite, tests et evaluation continue](https://ai-due.com/fr/blog/workflow-ia-observabilite-tests), [alternative zapier open source pour pme : architecture ia sobre](https://ai-due.com/fr/blog/alternative-zapier-open-source-pme), [scenario ia make vs n8n : choisir selon gouvernance et equipe](https://ai-due.com/fr/blog/scenario-ia-make-vs-n8n) aide aussi a maintenir une vision coherente du systeme.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

@@ -149,11 +149,11 @@ AI automation is a major growth lever for businesses in 2025. The technologies a
 
 - To go deeper, check out [AI architecture fundamentals](https://ai-due.com/fr/blog/architecture-ia-fondamentaux)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

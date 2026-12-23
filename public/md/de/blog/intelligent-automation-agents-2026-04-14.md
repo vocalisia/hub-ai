@@ -105,11 +105,11 @@ La clé du succès réside dans une approche structurée : identifier les bons c
 
 Pour aller plus loin dans votre stratégie d'automatisation, explorez notre guide complet sur les [workflows d'automatisation IA pour les entreprises modernes](https://ai-due.com/fr/blog/ai-workflow-automation-2026-04-14) et commencez à construire votre feuille de route agentique dès aujourd'hui. L'avantage concurrentiel appartient à ceux qui agissent maintenant.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 [Retour au blog](https://ai-due.com/de/blog)
 

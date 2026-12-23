@@ -220,11 +220,11 @@ The major challenge remains [trust](https://trustly-ai.com/): trust in defensive
 
 - To go deeper, check out [AI in the Nordic countries](https://ai-due.com/fr/blog/ia-scandinavie-nordics)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

@@ -172,11 +172,11 @@ Vancouver and Western Canada are positioned for **sustained growth** in the AI f
 
 - To learn more, see [AI and Sustainable Energy](https://ai-due.com/fr/blog/ia-energie-climat)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

@@ -230,11 +230,11 @@ The agriculture of tomorrow will be intelligent, connected, and regenerative —
 
 - For deeper insights, see [AI ethics and trust](https://ai-due.com/fr/blog/ia-ethique-confiance)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

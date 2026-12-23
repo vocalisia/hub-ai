@@ -246,9 +246,9 @@ La [confiance dans ces outils](https://trustly-ai.com/) est la condition sine qu
 
 - Pour approfondir, consultez [l'architecture RAG](https://ai-due.com/fr/blog/architecture-rag-retrieval)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

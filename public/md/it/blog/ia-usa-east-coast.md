@@ -182,11 +182,11 @@ La Costa Est degli Stati Uniti offre un ecosistema IA complementare a quello del
 
 - Per saperne di piu, consulta [l'IA nel Regno Unito](https://ai-due.com/fr/blog/ia-uk-2025)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

@@ -252,11 +252,11 @@ KI-Ethik ist weder Luxus noch Zwang — sie ist eine **Erfolgsbedingung**. Unter
 
 - Vertiefen Sie sich in [KI und Personalwesen](https://ai-due.com/fr/blog/ia-rh-recrutement)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

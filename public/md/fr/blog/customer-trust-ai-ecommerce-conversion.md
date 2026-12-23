@@ -211,9 +211,9 @@ Pour aller plus loin, consultez notre article sur [le dropshipping IA en 2026](h
 
 - 🌸 [woman-cute.com](https://woman-cute.com/) — *Beauté & lifestyle augmentés par l'IA*
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

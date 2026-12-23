@@ -280,11 +280,11 @@ Estland weist den Weg in der Cybersicherheit angewandt auf KI. Fur weitere Verti
 
 Lesen Sie auch: [Cloud- und Hybrid-Architektur fur KI](https://ai-due.com/fr/blog/architecture-ia-cloud-hybrid) und unseren Leitfaden uber die [Grundlagen der KI-Architektur](https://ai-due.com/fr/blog/architecture-ia-fondamentaux). Entdecken Sie auch die [Architektur autonomer KI-Agenten](https://ai-due.com/fr/blog/architecture-agents-autonomes) und das [Deployment von LLMs in Produktion](https://ai-due.com/fr/blog/architecture-llm-production).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

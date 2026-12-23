@@ -108,9 +108,9 @@ Le choix depend du niveau de controle attendu. Make convient aux scenarios rapid
 
 Il faut documenter les prompts, les outils, les permissions, les tests et les criteres d'escalade. Le maillage avec [scenario ia make : crm, email et qualification automatique](https://ai-due.com/fr/blog/scenario-ia-make-crm-email), [ia entreprise : roadmap pragmatique pour les premiers deploiements](https://ai-due.com/fr/blog/ia-entreprise-roadmap-90-jours), [n8n self hosted + agent ia : stack technique de reference](https://ai-due.com/fr/blog/n8n-self-hosted-agent-ia-stack), [multi agent framework : orchestrer roles, memoire et outils](https://ai-due.com/fr/blog/multi-agent-framework-orchestration) aide aussi a maintenir une vision coherente du systeme.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

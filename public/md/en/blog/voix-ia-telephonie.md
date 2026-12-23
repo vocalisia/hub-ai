@@ -218,11 +218,11 @@ AI telephony represents one of the most immediate and profitable applications of
 
 - To learn more, see [Autonomous AI Agents](https://ai-due.com/fr/blog/agents-ia-autonomes)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

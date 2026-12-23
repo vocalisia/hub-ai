@@ -112,9 +112,9 @@ Il faut documenter les prompts, les outils, les permissions, les tests et les cr
 
 Pour passer du playbook à l’opérationnel, consultez les [données HubSpot propres](https://ai-due.com/fr/blog/agent-ia-hubspot-donnees-propres), le [workflow commercial avec agent IA](https://ai-due.com/fr/blog/agent-ia-hubspot-workflow-commercial) et les [méthodes de génération de leads IA](https://ai-due.com/fr/blog/ai-lead-generation-methods-2026).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

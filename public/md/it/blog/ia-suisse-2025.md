@@ -53,11 +53,11 @@ Le aziende elvetiche dispongono di un ricco ecosistema per accompagnarle nella t
 
 - Scopri anche gli [agenti IA autonomi](https://ai-due.com/fr/blog/agents-ia-autonomes)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

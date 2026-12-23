@@ -178,11 +178,11 @@ SEO im Jahr 2025 ist komplexer, nuancierter und spannender als je zuvor. Kunstli
 
 - Erfahren Sie mehr uber [KI in Frankreich 2025](https://ai-due.com/fr/blog/ia-france-2025)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

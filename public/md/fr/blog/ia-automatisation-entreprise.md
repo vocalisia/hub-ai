@@ -149,9 +149,9 @@ L'automatisation par l'IA est un levier de croissance majeur pour les entreprise
 
 - Pour approfondir, consultez [les fondamentaux de l'architecture IA](https://ai-due.com/fr/blog/architecture-ia-fondamentaux)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

@@ -314,11 +314,11 @@ Lausanne and French-speaking Switzerland are at the forefront of this innovation
 
 Also read: [AI telephony and synthetic voice](https://ai-due.com/fr/blog/voix-ia-telephonie) and our guide on [AI architecture fundamentals](https://ai-due.com/fr/blog/architecture-ia-fondamentaux). Also discover [autonomous AI agent architecture](https://ai-due.com/fr/blog/architecture-agents-autonomes) and [AI in Switzerland 2025](https://ai-due.com/fr/blog/ia-suisse-2025).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

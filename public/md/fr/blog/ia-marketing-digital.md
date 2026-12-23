@@ -240,9 +240,9 @@ Le marketing digital de 2025 est **inseparable de l'intelligence artificielle**.
 
 - Pour approfondir, consultez [l'e-commerce et l'IA](https://ai-due.com/fr/blog/ia-ecommerce-retail)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

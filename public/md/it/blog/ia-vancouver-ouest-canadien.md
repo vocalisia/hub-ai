@@ -172,11 +172,11 @@ Vancouver e il Canada occidentale sono posizionati per una **crescita sostenuta*
 
 - Per saperne di piu, consulta [IA e energia sostenibile](https://ai-due.com/fr/blog/ia-energie-climat)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

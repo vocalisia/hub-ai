@@ -100,9 +100,9 @@ Notez l’incertitude, son impact et la preuve demandée. Ne remplacez pas l’a
 
 - [CNIL — intelligence artificielle](https://www.cnil.fr/fr/intelligence-artificielle)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

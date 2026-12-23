@@ -176,11 +176,11 @@ Möchten Sie sich tiefer mit dem Thema Sicherheit auf Marktplätzen und dem Schu
 
 - 🌸 [woman-cute.com](https://woman-cute.com/) — *Beauty & Lifestyle mit KI*
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 [Retour au blog](https://ai-due.com/de/blog)
 

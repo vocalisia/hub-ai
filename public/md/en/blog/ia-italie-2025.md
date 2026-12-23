@@ -168,11 +168,11 @@ The unique combination of **creativity, industrial know-how, and cultural herita
 
 - For more insights, see [AI and Fintech](https://ai-due.com/fr/blog/ia-fintech-banque)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 [Retour au blog](https://ai-due.com/en/blog)
 

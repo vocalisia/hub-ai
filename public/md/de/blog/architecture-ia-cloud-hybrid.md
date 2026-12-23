@@ -241,11 +241,11 @@ Vertiefen Sie Ihr Wissen mit unserem Leitfaden uber die [Grundlagen der KI-Archi
 
 Fur weitere Vertiefung konsultieren Sie die [KI-Sicherheitsarchitektur](https://ai-due.com/fr/blog/architecture-ia-securite) und unseren Leitfaden uber [MLOps-Pipelines](https://ai-due.com/fr/blog/architecture-mlops-pipeline). Lesen Sie auch: [Edge AI und IoT](https://ai-due.com/fr/blog/architecture-ia-edge-iot) und das [KI-Panorama in der Schweiz](https://ai-due.com/fr/blog/ia-suisse-2025).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

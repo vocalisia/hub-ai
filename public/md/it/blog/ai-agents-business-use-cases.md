@@ -273,11 +273,11 @@ Ciò che spesso manca è il primo passo. Identifica il tuo caso d'uso prioritari
 
 - 🌸 [woman-cute.com](https://woman-cute.com/) — *Bellezza & lifestyle con l'IA*
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 [Retour au blog](https://ai-due.com/it/blog)
 

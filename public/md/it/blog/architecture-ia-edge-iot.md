@@ -265,11 +265,11 @@ Per approfondire, scoprite il nostro articolo su [IA e mobilita Tesla](https://a
 
 Leggete anche: [Architettura Cloud e Ibrida per l'IA](https://ai-due.com/fr/blog/architecture-ia-cloud-hybrid) e la nostra guida sui [fondamenti dell'architettura IA](https://ai-due.com/fr/blog/architecture-ia-fondamentaux). Scoprite anche come [l'IA trasforma l'agricoltura](https://ai-due.com/fr/blog/ia-agriculture-agritech) e [IA ed energia sostenibile](https://ai-due.com/fr/blog/ia-energie-climat).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

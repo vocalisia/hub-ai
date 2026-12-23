@@ -265,11 +265,11 @@ For more depth, discover our article on [AI and Tesla mobility](https://ai-due.c
 
 Read also: [Cloud and Hybrid Architecture for AI](https://ai-due.com/fr/blog/architecture-ia-cloud-hybrid) and our guide on [AI architecture fundamentals](https://ai-due.com/fr/blog/architecture-ia-fondamentaux). Discover also how [AI is transforming agriculture](https://ai-due.com/fr/blog/ia-agriculture-agritech) and [AI and sustainable energy](https://ai-due.com/fr/blog/ia-energie-climat).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 
