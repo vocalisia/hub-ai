@@ -280,11 +280,11 @@ L'Estonia indica la via in materia di cybersicurezza applicata all'IA. Per appro
 
 Leggete anche: [Architettura Cloud e Ibrida per l'IA](https://ai-due.com/fr/blog/architecture-ia-cloud-hybrid) e la nostra guida sui [fondamenti dell'architettura IA](https://ai-due.com/fr/blog/architecture-ia-fondamentaux). Scoprite anche l'[architettura degli agenti IA autonomi](https://ai-due.com/fr/blog/architecture-agents-autonomes) e il [deployment dei LLMs in produzione](https://ai-due.com/fr/blog/architecture-llm-production).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

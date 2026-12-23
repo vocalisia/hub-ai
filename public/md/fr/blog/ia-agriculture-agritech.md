@@ -230,9 +230,9 @@ L'agriculture de demain sera intelligente, connectee et regenerative — et l'IA
 
 - Pour approfondir, consultez [l'ethique et la confiance en IA](https://ai-due.com/fr/blog/ia-ethique-confiance)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

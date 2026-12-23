@@ -126,11 +126,11 @@ Ne laissez pas vos concurrents prendre de l'avance. Identifiez dès aujourd'hui 
 
 Pour choisir le bon niveau d’automatisation, comparez les [alternatives open source à Zapier](https://ai-due.com/fr/blog/alternative-zapier-open-source-ia), [agent IA ou automatisation classique](https://ai-due.com/fr/blog/agent-ia-vs-automation-classique) et les [outils IA pour les entreprises](https://ai-due.com/fr/blog/11-essential-ai-tools-businesses-2026).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 [Retour au blog](https://ai-due.com/it/blog)
 

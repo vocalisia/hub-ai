@@ -287,11 +287,11 @@ The ai-due.com network is there to support you in each of these steps. Whether y
 
 - 🌸 [woman-cute.com](https://woman-cute.com/) — *Beauty & lifestyle powered by AI*
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 [Retour au blog](https://ai-due.com/en/blog)
 

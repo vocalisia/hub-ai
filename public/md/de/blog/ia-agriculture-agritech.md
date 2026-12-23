@@ -230,11 +230,11 @@ Die Landwirtschaft von morgen wird intelligent, vernetzt und regenerativ sein â€
 
 - Zur Vertiefung: [KI-Ethik und Vertrauen](https://ai-due.com/fr/blog/ia-ethique-confiance)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

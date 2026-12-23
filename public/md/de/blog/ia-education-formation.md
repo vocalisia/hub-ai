@@ -206,11 +206,11 @@ Der Schluessel zum Erfolg liegt in einem intelligenten Gleichgewicht zwischen Te
 
 - Vertiefen Sie sich in [KI in Frankreich 2025](https://ai-due.com/fr/blog/ia-france-2025)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

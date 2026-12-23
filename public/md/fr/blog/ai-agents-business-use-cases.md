@@ -279,9 +279,9 @@ Ce qui manque souvent, c'est le premier pas. Identifiez votre cas d'usage priori
 
 Pour prioriser les cas d’usage, retrouvez [les agents IA pour les entreprises](https://ai-due.com/fr/blog/ai-agents-for-business-2026-04-14), la [révolution de l’IA agentique](https://ai-due.com/fr/blog/agentic-ai-business-revolution) et les [méthodes de génération de leads IA](https://ai-due.com/fr/blog/ai-lead-generation-methods-2026).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

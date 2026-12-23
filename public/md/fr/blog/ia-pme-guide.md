@@ -171,9 +171,9 @@ La digitalisation par l'IA n'est plus un luxe, c'est une necessite pour les PME 
 
 - Pour approfondir, consultez [la telephonie IA et voix synthetique](https://ai-due.com/fr/blog/voix-ia-telephonie)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

@@ -206,11 +206,11 @@ KI verbessert nicht nur die bestehende Mobilitat — sie **erfindet ihre Grundla
 
 Lesen Sie auch: [KI und nachhaltige Energie](https://ai-due.com/fr/blog/ia-energie-climat) und unseren Leitfaden zur [Edge-KI- und IoT-Architektur](https://ai-due.com/fr/blog/architecture-ia-edge-iot).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

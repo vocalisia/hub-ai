@@ -53,11 +53,11 @@ Swiss companies have access to a rich ecosystem to support their AI transformati
 
 - Discover also [Autonomous AI Agents](https://ai-due.com/fr/blog/agents-ia-autonomes)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

@@ -246,11 +246,11 @@ Law is entering a new era thanks to artificial intelligence. From London to juri
 
 - For a deeper dive, see [RAG architecture](https://ai-due.com/fr/blog/architecture-rag-retrieval)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

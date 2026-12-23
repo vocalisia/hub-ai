@@ -102,9 +102,9 @@ Le choix depend du niveau de controle attendu. Make convient aux scenarios rapid
 
 Il faut documenter les prompts, les outils, les permissions, les tests et les criteres d'escalade. Le maillage avec [automatisation ia b2b : support client, sla et knowledge base](https://ai-due.com/fr/blog/automatisation-ia-b2b-support-client), [agent ia hubspot : pourquoi la qualite des donnees decide du resultat](https://ai-due.com/fr/blog/agent-ia-hubspot-donnees-propres), [plateforme agent ia : les criteres de selection pour une equipe b2b](https://ai-due.com/fr/blog/plateforme-agent-ia-criteres-selection), [automatisation ia b2b : playbook operationnel pour dirigeants](https://ai-due.com/fr/blog/automatisation-ia-b2b-playbook) aide aussi a maintenir une vision coherente du systeme.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

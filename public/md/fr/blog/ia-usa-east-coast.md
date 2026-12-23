@@ -182,9 +182,9 @@ La cote Est des Etats-Unis offre un ecosysteme IA complementaire a celui de la S
 
 - Pour approfondir, consultez [l'IA au Royaume-Uni](https://ai-due.com/fr/blog/ia-uk-2025)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

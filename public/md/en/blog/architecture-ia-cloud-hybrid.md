@@ -241,11 +241,11 @@ Deepen your knowledge with our guide on [AI architecture fundamentals](https://a
 
 For more depth, consult [AI security architecture](https://ai-due.com/fr/blog/architecture-ia-securite) and our guide on [MLOps pipelines](https://ai-due.com/fr/blog/architecture-mlops-pipeline). Read also: [Edge AI and IoT](https://ai-due.com/fr/blog/architecture-ia-edge-iot) and the [AI landscape in Switzerland](https://ai-due.com/fr/blog/ia-suisse-2025).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

@@ -130,9 +130,9 @@ Avec sa base industrielle solide, ses universites d'excellence et un soutien pol
 
 - Pour approfondir, consultez [l'IA et la Fintech](https://ai-due.com/fr/blog/ia-fintech-banque)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

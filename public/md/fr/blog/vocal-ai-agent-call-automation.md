@@ -165,9 +165,9 @@ Si la gestion de vos appels représente un coût ou une friction dans votre orga
 
 - 🌸 [woman-cute.com](https://woman-cute.com/) — *Beauté & lifestyle augmentés par l'IA*
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

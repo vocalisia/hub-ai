@@ -255,9 +255,9 @@ Pour approfondir, consultez [l'architecture RAG pour l'entreprise](https://ai-du
 
 Deployer un chatbot IA en 2026, c'est bien plus qu'installer un widget sur un site web. C'est repenser la **relation client** a travers le prisme de l'intelligence artificielle. Les entreprises qui reussissent sont celles qui investissent dans la qualite des donnees, le design conversationnel et l'amelioration continue. Le chatbot n'est pas une destination — c'est un voyage d'optimisation permanente qui genere de la valeur des les premiers mois.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

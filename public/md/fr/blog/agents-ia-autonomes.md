@@ -182,9 +182,9 @@ Explorez l'ecosysteme complet sur [Agents IA Pro](https://agents-ia.pro/) et dec
 
 Pour planifier un déploiement, poursuivez avec le [guide de l’agent IA autonome](https://ai-due.com/fr/blog/agent-ia-autonome-guide-complet), les [agents IA en entreprise](https://ai-due.com/fr/blog/agent-ia-entreprise-guide-2026) et la [révolution de l’IA agentique](https://ai-due.com/fr/blog/agentic-ai-business-revolution).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

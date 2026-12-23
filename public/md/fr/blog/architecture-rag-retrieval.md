@@ -272,9 +272,9 @@ Pour aller plus loin, decouvrez comment deployer un [LLM en production](https://
 
 Lire aussi : [Architecture des agents IA autonomes](https://ai-due.com/fr/blog/architecture-agents-autonomes) et notre guide sur la [securite des architectures IA](https://ai-due.com/fr/blog/architecture-ia-securite). Decouvrez aussi comment l'[IA transforme le SEO](https://ai-due.com/fr/blog/seo-ia-2025) et les [chatbots IA pour entreprises](https://ai-due.com/fr/blog/chatbot-ia-entreprise).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

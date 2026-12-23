@@ -227,9 +227,9 @@ Pour compléter votre stratégie, découvrez comment [les stratégies de vente e
 
 Pour compléter votre plan e-commerce, découvrez les [certifications IA qui renforcent la conversion](https://ai-due.com/fr/blog/ai-certifications-boost-ecommerce-conversions), les [outils IA de marketing digital](https://ai-due.com/fr/blog/ai-digital-marketing-sme-tools) et le [guide du SEO avec l’IA](https://ai-due.com/fr/blog/ai-seo-2026-complete-guide).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

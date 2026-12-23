@@ -214,9 +214,9 @@ Commencez par un canal unique — l'e-mail IA est souvent le plus simple à mett
 
 Pour structurer la prospection, consultez les [méthodes de génération de leads IA](https://ai-due.com/fr/blog/ai-lead-generation-methods-2026), le [workflow commercial avec HubSpot](https://ai-due.com/fr/blog/agent-ia-hubspot-workflow-commercial) et les [workflows IA à automatiser](https://ai-due.com/fr/blog/ai-workflow-automation-2026-04-14).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

@@ -149,11 +149,11 @@ KI-Automatisierung ist ein wichtiger Wachstumshebel fuer Unternehmen im Jahr 202
 
 - Vertiefen Sie sich in [die Grundlagen der KI-Architektur](https://ai-due.com/fr/blog/architecture-ia-fondamentaux)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

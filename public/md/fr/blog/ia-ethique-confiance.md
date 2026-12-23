@@ -252,9 +252,9 @@ L'ethique IA n'est pas un luxe ni une contrainte — c'est une **condition de su
 
 - Pour approfondir, consultez [l'IA et les RH](https://ai-due.com/fr/blog/ia-rh-recrutement)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

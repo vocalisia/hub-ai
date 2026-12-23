@@ -112,9 +112,9 @@ Il faut documenter les prompts, les outils, les permissions, les tests et les cr
 
 Pour approfondir le déploiement, découvrez le [guide de l’agent IA autonome](https://ai-due.com/fr/blog/agent-ia-autonome-guide-complet), la qualité des [données HubSpot pour les agents IA](https://ai-due.com/fr/blog/agent-ia-hubspot-donnees-propres) et les [workflows IA en entreprise](https://ai-due.com/fr/blog/ai-workflow-automation-2026-04-14).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

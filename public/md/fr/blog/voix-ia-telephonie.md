@@ -218,9 +218,9 @@ La telephonie IA represente l'une des applications les plus immediates et les pl
 
 - Pour approfondir, consultez les [agents IA autonomes](https://ai-due.com/fr/blog/agents-ia-autonomes)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

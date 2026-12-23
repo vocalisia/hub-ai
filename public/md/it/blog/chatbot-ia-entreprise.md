@@ -255,11 +255,11 @@ Per approfondire, consultate [l'architettura RAG per l'impresa](https://ai-due.c
 
 Deployare un chatbot IA nel 2025 e molto di piu che installare un widget su un sito web. Significa ripensare la **relazione con il cliente** attraverso il prisma dell'intelligenza artificiale. Le imprese che hanno successo sono quelle che investono nella qualita dei dati, nel design conversazionale e nel miglioramento continuo. Il chatbot non e una destinazione — e un viaggio di ottimizzazione permanente che genera valore fin dai primi mesi.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

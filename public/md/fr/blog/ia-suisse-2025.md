@@ -53,9 +53,9 @@ Les entreprises helvetiques disposent d'un ecosysteme riche pour les accompagner
 
 - Decouvrez aussi les [agents IA autonomes](https://ai-due.com/fr/blog/agents-ia-autonomes)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

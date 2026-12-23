@@ -224,9 +224,9 @@ L'architecture que vous choisissez aujourd'hui determinera votre capacite a scal
 
 Lire aussi : [Architecture RAG pour l'entreprise](https://ai-due.com/fr/blog/architecture-rag-retrieval) et notre guide sur les [pipelines MLOps](https://ai-due.com/fr/blog/architecture-mlops-pipeline). Decouvrez aussi l'[IA generative et ses architectures](https://ai-due.com/fr/blog/ia-generative-architecture).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

@@ -54,11 +54,11 @@ Das Okosystem in Montreal profitiert von engen Verbindungen zu spezialisierten K
 
 - Entdecken Sie auch: [Autonome KI-Agenten](https://ai-due.com/fr/blog/agents-ia-autonomes)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

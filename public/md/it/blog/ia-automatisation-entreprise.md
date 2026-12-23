@@ -149,11 +149,11 @@ L'automazione tramite IA e una leva di crescita fondamentale per le aziende nel 
 
 - Per approfondire, consultate [i fondamentali dell'architettura IA](https://ai-due.com/fr/blog/architecture-ia-fondamentaux)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

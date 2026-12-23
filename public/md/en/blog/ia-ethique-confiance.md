@@ -252,11 +252,11 @@ AI ethics is not a luxury or a constraint — it is a **condition for success**.
 
 - For more insights, see [AI and HR](https://ai-due.com/fr/blog/ia-rh-recrutement)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

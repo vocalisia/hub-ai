@@ -88,11 +88,11 @@ Parti dal workflow. Make e utile per scenari rapidi, n8n self hosted per maggior
 
 Documenta prompt, strumenti, permessi, test, criteri di escalation e ownership. Mantieni il sistema piccolo prima di ampliarlo.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

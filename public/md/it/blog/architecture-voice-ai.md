@@ -310,11 +310,11 @@ Losanna e la Svizzera romanda sono all'avanguardia di questa innovazione. Per ap
 
 Leggete anche: [Telefonia IA e voce sintetica](https://ai-due.com/fr/blog/voix-ia-telephonie) e la nostra guida sui [fondamentali dell'architettura IA](https://ai-due.com/fr/blog/architecture-ia-fondamentaux). Scoprite anche l'[architettura degli agenti IA autonomi](https://ai-due.com/fr/blog/architecture-agents-autonomes) e l'[IA in Svizzera 2025](https://ai-due.com/fr/blog/ia-suisse-2025).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

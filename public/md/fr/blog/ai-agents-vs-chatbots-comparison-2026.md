@@ -200,9 +200,9 @@ Ce qui est certain, c'est que la frontière entre les deux s'estompe rapidement.
 
 Pour compléter la comparaison, consultez [agents IA ou chatbots](https://ai-due.com/fr/blog/ai-agents-vs-chatbots-comparison-2026), les [cas d’usage des agents IA](https://ai-due.com/fr/blog/ai-agents-business-use-cases) et l’[agent WhatsApp IA](https://ai-due.com/fr/blog/whatsapp-ai-agent-customer-communication).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

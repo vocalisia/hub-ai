@@ -206,11 +206,11 @@ La chiave del successo risiede in un equilibrio intelligente tra tecnologia e um
 
 - Per approfondire, consultate [l'IA in Francia 2025](https://ai-due.com/fr/blog/ia-france-2025)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

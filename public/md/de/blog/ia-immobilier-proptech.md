@@ -210,11 +210,11 @@ Fuer Immobilienprofis ist KI kein Luxus mehr — sie ist ein unverzichtbares Wer
 
 - Vertiefen Sie sich in [Edge-KI und IoT](https://ai-due.com/fr/blog/architecture-ia-edge-iot)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

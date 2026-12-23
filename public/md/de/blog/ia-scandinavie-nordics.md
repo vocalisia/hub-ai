@@ -148,11 +148,11 @@ Die nordischen Lander beweisen, dass ein bluhendees KI-Okosystem nicht allein vo
 
 - Vertiefen Sie sich in [Edge-KI und IoT](https://ai-due.com/fr/blog/architecture-ia-edge-iot)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

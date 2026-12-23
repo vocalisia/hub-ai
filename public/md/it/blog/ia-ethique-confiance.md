@@ -252,11 +252,11 @@ L'etica dell'IA non e un lusso ne un vincolo — e una **condizione di successo*
 
 - Per approfondire, consultate [IA e Risorse Umane](https://ai-due.com/fr/blog/ia-rh-recrutement)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

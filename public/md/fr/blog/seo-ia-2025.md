@@ -178,9 +178,9 @@ Le SEO en 2026 est plus complexe, plus nuance et plus passionnant que jamais. L'
 
 - Pour approfondir, consultez [l'IA en France 2025](https://ai-due.com/fr/blog/ia-france-2025)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

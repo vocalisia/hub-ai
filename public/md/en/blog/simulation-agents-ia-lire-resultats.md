@@ -102,11 +102,11 @@ Elle peut explorer des hypothèses, mais une décision financière exige des don
 
 - [CNIL — intelligence artificielle](https://www.cnil.fr/fr/intelligence-artificielle)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

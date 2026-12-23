@@ -248,11 +248,11 @@ Comprendere queste architetture e essenziale per fare le scelte tecnologiche giu
 
 Leggete anche: [Architettura RAG per l'azienda](https://ai-due.com/fr/blog/architecture-rag-retrieval) e la nostra guida sui [fondamentali dell'architettura IA](https://ai-due.com/fr/blog/architecture-ia-fondamentaux). Scoprite inoltre l'[architettura Voice AI](https://ai-due.com/fr/blog/architecture-voice-ai) e gli [agenti IA autonomi](https://ai-due.com/fr/blog/agents-ia-autonomes).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

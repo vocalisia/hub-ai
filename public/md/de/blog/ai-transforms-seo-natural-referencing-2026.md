@@ -224,11 +224,11 @@ Um tiefer in bestimmte Techniken einzutauchen, schauen Sie sich unsere [guide SE
 
 - 🌸 [woman-cute.com](https://woman-cute.com/) — *Beauty & Lifestyle mit KI*
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 [Retour au blog](https://ai-due.com/de/blog)
 

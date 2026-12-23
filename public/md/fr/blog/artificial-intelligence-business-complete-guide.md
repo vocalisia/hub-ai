@@ -232,9 +232,9 @@ Explorez les ressources spécialisées de notre réseau — agents autonomes, IA
 
 - 🌸 [woman-cute.com](https://woman-cute.com/) — *Beauté & lifestyle augmentés par l'IA*
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

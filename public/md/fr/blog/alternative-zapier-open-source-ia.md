@@ -112,9 +112,9 @@ Il faut documenter les prompts, les outils, les permissions, les tests et les cr
 
 Pour relier l’outillage à vos processus, lisez les [workflows IA à automatiser](https://ai-due.com/fr/blog/ai-workflow-automation-2026-04-14), la comparaison [agent IA ou automatisation classique](https://ai-due.com/fr/blog/agent-ia-vs-automation-classique) et le [playbook RevOps HubSpot](https://ai-due.com/fr/blog/agent-ia-hubspot-playbook-revops).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

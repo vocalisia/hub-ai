@@ -171,11 +171,11 @@ Digitalisierung durch KI ist kein Luxus mehr — sie ist eine Notwendigkeit fur 
 
 - Vertiefen Sie sich in [KI-Telefonie und synthetische Stimme](https://ai-due.com/fr/blog/voix-ia-telephonie)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

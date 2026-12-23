@@ -306,11 +306,11 @@ Um die Grundlagen zu beherrschen, lesen Sie unseren Leitfaden zu den [Grundlagen
 
 Lesen Sie auch: [LLM in Produktion deployen](https://ai-due.com/fr/blog/architecture-llm-production) und unseren Leitfaden zur [RAG-Architektur](https://ai-due.com/fr/blog/architecture-rag-retrieval). Entdecken Sie auch die [Cloud- und Hybrid-Architektur](https://ai-due.com/fr/blog/architecture-ia-cloud-hybrid) und [KI fuer KMU](https://ai-due.com/fr/blog/ia-pme-guide).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

@@ -185,9 +185,9 @@ La question n'est pas de savoir si votre secteur sera transformé par l'IA agent
 
 Pour passer de la vision aux usages, consultez les [cas d’usage des agents IA](https://ai-due.com/fr/blog/ai-agents-business-use-cases), le [guide de l’agent IA autonome](https://ai-due.com/fr/blog/agent-ia-autonome-guide-complet) et les [tendances IA pour entrepreneurs](https://ai-due.com/fr/blog/ai-trends-2026-entrepreneurs).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

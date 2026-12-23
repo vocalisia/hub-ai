@@ -102,9 +102,9 @@ Le choix depend du niveau de controle attendu. Make convient aux scenarios rapid
 
 Il faut documenter les prompts, les outils, les permissions, les tests et les criteres d'escalade. Le maillage avec [agent ia entreprise : guide complet pour deployer sans chaos](https://ai-due.com/fr/blog/agent-ia-entreprise-guide-2026), [n8n self hosted : architecture propre pour automatisation ia](https://ai-due.com/fr/blog/n8n-self-hosted-architecture-ia), [multi agent framework : comparatif production pour 2026](https://ai-due.com/fr/blog/multi-agent-framework-comparatif-production), [agent ia hubspot : automatiser le suivi commercial sans perdre le contexte](https://ai-due.com/fr/blog/agent-ia-hubspot-workflow-commercial) aide aussi a maintenir une vision coherente du systeme.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

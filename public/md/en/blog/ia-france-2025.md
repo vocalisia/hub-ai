@@ -136,11 +136,11 @@ France has all the ingredients to become a global AI leader: exceptional talent,
 
 - For more insights, see [AI in the UK](https://ai-due.com/fr/blog/ia-uk-2025)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

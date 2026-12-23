@@ -232,9 +232,9 @@ Pour cadrer un premier agent, poursuivez avec le [guide des agents IA en entrepr
 
 La [définition d’un agent IA et son lien avec les LLM](https://ai-due.com/fr/blog/agent-ia-definition-llm-citation) aide aussi à distinguer les capacités réelles d’un système autonome.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

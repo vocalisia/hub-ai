@@ -271,9 +271,9 @@ Pour compléter votre stratégie, consultez notre guide complet sur [la recherch
 
 Pour intégrer l’audio à votre stratégie, consultez le [guide du SEO avec l’IA](https://ai-due.com/fr/blog/ai-seo-2026-complete-guide), l’article sur [l’IA et le référencement naturel](https://ai-due.com/fr/blog/ai-transforms-seo-natural-referencing-2026) et l’[agent vocal IA](https://ai-due.com/fr/blog/vocal-ai-agent-call-automation).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

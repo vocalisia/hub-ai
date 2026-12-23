@@ -156,11 +156,11 @@ La Penisola Iberica dimostra che non e mai troppo tardi per posizionarsi sul mer
 
 - Per approfondire, consultate [l'IA e il marketing digitale](https://ai-due.com/fr/blog/ia-marketing-digital)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 [Retour au blog](https://ai-due.com/it/blog)
 

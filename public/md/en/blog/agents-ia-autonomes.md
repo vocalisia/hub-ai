@@ -174,11 +174,11 @@ Explore the full ecosystem on [Agents IA Pro](https://agents-ia.pro/) and discov
 
 *This article is part of the [Hub AI](https://ai-due.com/) ecosystem, your gateway to artificial intelligence in Switzerland, Europe, and the Americas.*
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

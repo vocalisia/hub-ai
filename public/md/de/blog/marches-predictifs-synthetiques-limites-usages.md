@@ -100,11 +100,11 @@ Le signal synthétique ne constitue pas un conseil ni une garantie. Une décisio
 
 - [CNIL — intelligence artificielle](https://www.cnil.fr/fr/intelligence-artificielle)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

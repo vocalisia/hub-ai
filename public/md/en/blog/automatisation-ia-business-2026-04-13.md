@@ -117,11 +117,11 @@ La clé du succès ? Commencer petit, mesurer rigoureusement, et scaler ce qui f
 
 Pour aller encore plus loin dans votre stratégie, explorez comment les [agents IA autonomes révolutionnent l'automatisation business](https://ai-due.com/fr/blog/agents-ia-autonomes) et découvrez les architectures qui permettent de construire des systèmes véritablement scalables. L'avenir appartient aux entreprises qui agissent maintenant.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 [Retour au blog](https://ai-due.com/en/blog)
 

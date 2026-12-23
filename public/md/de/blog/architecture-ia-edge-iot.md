@@ -265,11 +265,11 @@ Fur weitere Vertiefung entdecken Sie unseren Artikel uber [KI und Tesla-Mobilita
 
 Lesen Sie auch: [Cloud- und Hybrid-Architektur fur KI](https://ai-due.com/fr/blog/architecture-ia-cloud-hybrid) und unseren Leitfaden uber die [Grundlagen der KI-Architektur](https://ai-due.com/fr/blog/architecture-ia-fondamentaux). Entdecken Sie auch, wie [KI die Landwirtschaft transformiert](https://ai-due.com/fr/blog/ia-agriculture-agritech) und [KI und nachhaltige Energie](https://ai-due.com/fr/blog/ia-energie-climat).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

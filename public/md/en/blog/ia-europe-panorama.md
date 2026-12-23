@@ -154,11 +154,11 @@ Europe has all the assets to play a leading role in the AI revolution: academic 
 
 - For more insights, see [AI in the Nordic Countries](https://ai-due.com/fr/blog/ia-scandinavie-nordics)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 [Retour au blog](https://ai-due.com/en/blog)
 

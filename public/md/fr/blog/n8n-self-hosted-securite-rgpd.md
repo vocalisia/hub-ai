@@ -102,9 +102,9 @@ Le choix depend du niveau de controle attendu. Make convient aux scenarios rapid
 
 Il faut documenter les prompts, les outils, les permissions, les tests et les criteres d'escalade. Le maillage avec [multi agent framework : langgraph, crewai, autogen en pratique](https://ai-due.com/fr/blog/multi-agent-framework-langgraph-crewai-autogen), [agent ia vs automatisation classique : ou placer la frontiere ?](https://ai-due.com/fr/blog/agent-ia-vs-automation-classique), [plateforme agent ia : connecteurs, api et systemes metier](https://ai-due.com/fr/blog/plateforme-agent-ia-connecteurs-api), [automatisation ia b2b : support client, sla et knowledge base](https://ai-due.com/fr/blog/automatisation-ia-b2b-support-client) aide aussi a maintenir une vision coherente du systeme.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

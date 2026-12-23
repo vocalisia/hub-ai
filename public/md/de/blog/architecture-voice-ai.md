@@ -310,11 +310,11 @@ Lausanne und die Westschweiz stehen an der Spitze dieser Innovation. Um weiterzu
 
 Lesen Sie auch: [KI-Telefonie und synthetische Stimme](https://ai-due.com/fr/blog/voix-ia-telephonie) und unseren Leitfaden zu den [Grundlagen der KI-Architektur](https://ai-due.com/fr/blog/architecture-ia-fondamentaux). Entdecken Sie auch die [Architektur autonomer KI-Agenten](https://ai-due.com/fr/blog/architecture-agents-autonomes) und [KI in der Schweiz 2025](https://ai-due.com/fr/blog/ia-suisse-2025).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

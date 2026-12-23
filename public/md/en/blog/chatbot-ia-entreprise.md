@@ -255,11 +255,11 @@ For deeper insights, see [RAG architecture for the enterprise](https://ai-due.co
 
 Deploying an AI chatbot in 2025 is much more than installing a widget on a website. It means rethinking the **customer relationship** through the lens of artificial intelligence. Successful companies are those that invest in data quality, conversational design, and continuous improvement. The chatbot is not a destination — it is a journey of ongoing optimization that generates value from the very first months.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

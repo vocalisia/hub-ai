@@ -150,11 +150,11 @@ Toronto ha saputo trasformare l'eredita accademica di Geoffrey Hinton in un ecos
 
 - Per approfondire, consultate [l'IA e la Fintech](https://ai-due.com/fr/blog/ia-fintech-banque)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

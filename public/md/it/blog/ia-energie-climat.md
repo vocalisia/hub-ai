@@ -232,11 +232,11 @@ La transizione energetica e una sfida collettiva — e l'IA e la leva che puo ac
 
 - Per approfondire, consultate [l'etica e la fiducia nell'IA](https://ai-due.com/fr/blog/ia-ethique-confiance)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 [Retour au blog](https://ai-due.com/it/blog)
 

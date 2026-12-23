@@ -148,11 +148,11 @@ The Nordic countries prove that a thriving AI ecosystem does not depend solely o
 
 - For a deeper dive, see [Edge AI and IoT](https://ai-due.com/fr/blog/architecture-ia-edge-iot)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

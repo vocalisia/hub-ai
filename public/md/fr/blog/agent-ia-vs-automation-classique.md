@@ -112,9 +112,9 @@ Il faut documenter les prompts, les outils, les permissions, les tests et les cr
 
 Pour choisir une architecture réaliste, lisez le [guide des agents IA en entreprise](https://ai-due.com/fr/blog/agent-ia-entreprise-guide-2026), les [workflows IA à automatiser](https://ai-due.com/fr/blog/ai-workflow-automation-2026-04-14) et les [alternatives open source à Zapier](https://ai-due.com/fr/blog/alternative-zapier-open-source-ia).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

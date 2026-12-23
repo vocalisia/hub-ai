@@ -248,11 +248,11 @@ Understanding these architectures is essential for making the right technology c
 
 Also read: [RAG Architecture for Enterprise](https://ai-due.com/fr/blog/architecture-rag-retrieval) and our guide on [AI architecture fundamentals](https://ai-due.com/fr/blog/architecture-ia-fondamentaux). Also discover [Voice AI architecture](https://ai-due.com/fr/blog/architecture-voice-ai) and [autonomous AI agents](https://ai-due.com/fr/blog/agents-ia-autonomes).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

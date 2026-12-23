@@ -206,9 +206,9 @@ La cle du succes reside dans un equilibre intelligent entre technologie et human
 
 - Pour approfondir, consultez [l'IA en France 2025](https://ai-due.com/fr/blog/ia-france-2025)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

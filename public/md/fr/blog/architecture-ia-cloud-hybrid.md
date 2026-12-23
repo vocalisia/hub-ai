@@ -241,9 +241,9 @@ Approfondissez vos connaissances avec notre guide sur les [fondamentaux de l'arc
 
 Pour approfondir, consultez [l'architecture de securite IA](https://ai-due.com/fr/blog/architecture-ia-securite) et notre guide sur les [pipelines MLOps](https://ai-due.com/fr/blog/architecture-mlops-pipeline). Lire aussi : [IA Edge et IoT](https://ai-due.com/fr/blog/architecture-ia-edge-iot) et le [panorama IA en Suisse](https://ai-due.com/fr/blog/ia-suisse-2025).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

@@ -248,9 +248,9 @@ Comprendre ces architectures est essentiel pour faire les bons choix technologiq
 
 Lire aussi : [Architecture RAG pour l'entreprise](https://ai-due.com/fr/blog/architecture-rag-retrieval) et notre guide sur les [fondamentaux de l'architecture IA](https://ai-due.com/fr/blog/architecture-ia-fondamentaux). Decouvrez egalement l'[architecture Voice AI](https://ai-due.com/fr/blog/architecture-voice-ai) et les [agents IA autonomes](https://ai-due.com/fr/blog/agents-ia-autonomes).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

@@ -220,11 +220,11 @@ Die groesste Herausforderung bleibt das [Vertrauen](https://trustly-ai.com/): Ve
 
 - Vertiefen Sie sich in [KI in den nordischen Laendern](https://ai-due.com/fr/blog/ia-scandinavie-nordics)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

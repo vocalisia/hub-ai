@@ -88,11 +88,11 @@ Beginnen Sie beim Workflow. Make eignet sich fuer schnelle Szenarien, n8n self h
 
 Dokumentieren Sie Prompts, Tools, Rechte, Tests, Eskalationsregeln und Ownership. Halten Sie den Umfang klein, bevor Sie erweitern.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

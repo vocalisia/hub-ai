@@ -102,9 +102,9 @@ Le choix depend du niveau de controle attendu. Make convient aux scenarios rapid
 
 Il faut documenter les prompts, les outils, les permissions, les tests et les criteres d'escalade. Le maillage avec [multi agent framework : comparatif production pour 2026](https://ai-due.com/fr/blog/multi-agent-framework-comparatif-production), [agent ia hubspot : automatiser le suivi commercial sans perdre le contexte](https://ai-due.com/fr/blog/agent-ia-hubspot-workflow-commercial), [workflow ia rag + crm + support : pattern de reference](https://ai-due.com/fr/blog/workflow-ia-rag-crm-support), [alternative zapier open source : n8n, activepieces et patterns ia](https://ai-due.com/fr/blog/alternative-zapier-open-source-n8n-activepieces) aide aussi a maintenir une vision coherente du systeme.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

@@ -144,11 +144,11 @@ The AI revolution in fintech is only just beginning. Zurich and Switzerland, wit
 
 - For more insights, see [AI in the UK](https://ai-due.com/fr/blog/ia-uk-2025) — the City of London and fintech AI
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

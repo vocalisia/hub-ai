@@ -102,9 +102,9 @@ Le choix depend du niveau de controle attendu. Make convient aux scenarios rapid
 
 Il faut documenter les prompts, les outils, les permissions, les tests et les criteres d'escalade. Le maillage avec [automatisation ia b2b : prospection, qualification et relance](https://ai-due.com/fr/blog/automatisation-ia-b2b-prospection), [agent ia hubspot : playbook revops pour pipeline b2b](https://ai-due.com/fr/blog/agent-ia-hubspot-playbook-revops), [workflow ia : observabilite, tests et evaluation continue](https://ai-due.com/fr/blog/workflow-ia-observabilite-tests), [alternative zapier open source pour pme : architecture ia sobre](https://ai-due.com/fr/blog/alternative-zapier-open-source-pme) aide aussi a maintenir une vision coherente du systeme.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

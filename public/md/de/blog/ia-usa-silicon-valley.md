@@ -158,11 +158,11 @@ Das Silicon Valley bleibt das unbestrittene Gravitationszentrum der globalen KI-
 
 - Erfahren Sie mehr uber [KI in Europa 2025](https://ai-due.com/fr/blog/ia-europe-panorama)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

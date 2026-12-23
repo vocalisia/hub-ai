@@ -174,11 +174,11 @@ Fur weitere Vertiefung erfahren Sie, wie Sie [Ihr Unternehmen mit KI automatisie
 
 Lesen Sie auch: [Ein LLM in Produktion einsetzen](https://ai-due.com/fr/blog/architecture-llm-production) und unseren Leitfaden uber [RAG-Architektur](https://ai-due.com/fr/blog/architecture-rag-retrieval). Entdecken Sie auch [MLOps-Pipelines](https://ai-due.com/fr/blog/architecture-mlops-pipeline) und [KI in der Schweiz 2025](https://ai-due.com/fr/blog/ia-suisse-2025).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

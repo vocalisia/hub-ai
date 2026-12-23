@@ -172,9 +172,9 @@ Vancouver et l'Ouest canadien sont positionnes pour une **croissance soutenue** 
 
 - Pour approfondir, consultez [l'IA et l'energie durable](https://ai-due.com/fr/blog/ia-energie-climat)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

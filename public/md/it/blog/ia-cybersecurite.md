@@ -220,11 +220,11 @@ La sfida principale resta la [fiducia](https://trustly-ai.com/): fiducia nei sis
 
 - Per approfondire, consultate [l'IA nei paesi nordici](https://ai-due.com/fr/blog/ia-scandinavie-nordics)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

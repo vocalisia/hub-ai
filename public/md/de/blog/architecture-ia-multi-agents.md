@@ -265,11 +265,11 @@ Pour approfondir les aspects pratiques du déploiement d'agents IA, consultez no
 
 - [Architecture d'Agents Autonomes Multi-Agents Orchestration Memory](https://ai-due.com/fr/blog/architecture-agents-autonomes)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

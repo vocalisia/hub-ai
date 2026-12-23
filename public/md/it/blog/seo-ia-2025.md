@@ -178,11 +178,11 @@ La SEO nel 2025 e piu complessa, piu sfumata e piu entusiasmante che mai. L'inte
 
 - Per saperne di piu, consulta [l'IA in Francia 2025](https://ai-due.com/fr/blog/ia-france-2025)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

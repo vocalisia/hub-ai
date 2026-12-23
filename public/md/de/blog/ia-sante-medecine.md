@@ -184,11 +184,11 @@ KI in der Medizin ist kein fernes Versprechen — sie ist bereits Realitat in Sc
 
 - Vertiefen Sie sich in [KI und Cybersicherheit](https://ai-due.com/fr/blog/ia-cybersecurite)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

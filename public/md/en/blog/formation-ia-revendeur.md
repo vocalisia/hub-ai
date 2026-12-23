@@ -258,11 +258,11 @@ Also read: [AI chatbots for enterprises](https://ai-due.com/fr/blog/chatbot-ia-e
 
 Becoming an AI reseller in 2025 is not a passing trend — it is a **structural market transformation**. Companies that don't adopt AI will be left behind, and they need trusted partners to guide them. With the right training, a clear positioning, and a commitment to customer satisfaction, the AI reseller business offers significant recurring revenue potential and a thriving professional activity.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

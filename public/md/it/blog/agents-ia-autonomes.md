@@ -174,11 +174,11 @@ Esplorate l'ecosistema completo su [Agents IA Pro](https://agents-ia.pro/) e sco
 
 *Questo articolo fa parte dell'ecosistema [Hub AI](https://ai-due.com/), il vostro portale verso l'intelligenza artificiale in Svizzera, Europa e Americhe.*
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

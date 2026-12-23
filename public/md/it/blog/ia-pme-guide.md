@@ -171,11 +171,11 @@ La digitalizzazione tramite IA non e piu un lusso, e una necessita per le PMI ch
 
 - Per approfondire, consulta [la telefonia IA e voce sintetica](https://ai-due.com/fr/blog/voix-ia-telephonie)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

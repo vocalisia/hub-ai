@@ -232,11 +232,11 @@ Die Energiewende ist eine kollektive Herausforderung — und KI ist der Hebel, d
 
 - Vertiefen Sie sich in [Ethik und Vertrauen in KI](https://ai-due.com/fr/blog/ia-ethique-confiance)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 [Retour au blog](https://ai-due.com/de/blog)
 

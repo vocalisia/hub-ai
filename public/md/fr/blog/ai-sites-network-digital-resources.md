@@ -327,9 +327,9 @@ Que vous soyez au tout début de votre parcours IA ou en train d'optimiser une s
 
 Pour explorer l’écosystème IA, retrouvez les [outils IA pour les entreprises](https://ai-due.com/fr/blog/11-essential-ai-tools-businesses-2026), les [tendances IA pour entrepreneurs](https://ai-due.com/fr/blog/ai-trends-2026-entrepreneurs) et la [révolution de l’IA agentique](https://ai-due.com/fr/blog/agentic-ai-business-revolution).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

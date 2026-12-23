@@ -144,11 +144,11 @@ Die KI-Revolution in der Fintech steht erst am Anfang. Zuerich und die Schweiz s
 
 - Vertiefen Sie sich in [KI im Vereinigten Koenigreich](https://ai-due.com/fr/blog/ia-uk-2025) — die City of London und Fintech-KI
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

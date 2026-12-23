@@ -344,9 +344,9 @@ Ces 11 recommandations couvrent les besoins fondamentaux des entreprises en 2026
 
 Pour passer d’une sélection d’outils à un déploiement cohérent, comparez aussi [les outils IA indispensables pour les entreprises](https://ai-due.com/fr/blog/11-essential-ai-tools-businesses-2026), consultez notre [guide des agents IA en entreprise](https://ai-due.com/fr/blog/agent-ia-entreprise-guide-2026) et structurez vos priorités avec [l’automatisation des workflows IA](https://ai-due.com/fr/blog/ai-workflow-automation-2026-04-14).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

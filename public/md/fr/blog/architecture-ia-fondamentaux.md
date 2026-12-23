@@ -174,9 +174,9 @@ Pour approfondir, decouvrez comment [automatiser votre entreprise avec l'IA](htt
 
 Lire aussi : [Deployer un LLM en production](https://ai-due.com/fr/blog/architecture-llm-production) et notre guide sur l'[architecture RAG](https://ai-due.com/fr/blog/architecture-rag-retrieval). Decouvrez egalement les [pipelines MLOps](https://ai-due.com/fr/blog/architecture-mlops-pipeline) et l'[IA en Suisse 2025](https://ai-due.com/fr/blog/ia-suisse-2025).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

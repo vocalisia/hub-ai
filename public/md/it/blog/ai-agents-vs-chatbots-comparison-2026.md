@@ -194,11 +194,11 @@ Ciò che è certo è che il confine tra i due si sta rapidamente sfumando. I cha
 
 - 🌸 [woman-cute.com](https://woman-cute.com/) — *Bellezza & lifestyle con l'IA*
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 [Retour au blog](https://ai-due.com/it/blog)
 

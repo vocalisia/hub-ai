@@ -186,9 +186,9 @@ Vous souhaitez aller plus loin dans la compréhension des innovations tech IA qu
 
 - 🌸 [woman-cute.com](https://woman-cute.com/) — *Beauté & lifestyle augmentés par l'IA*
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

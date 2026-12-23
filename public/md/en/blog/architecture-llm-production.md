@@ -224,11 +224,11 @@ The architecture you choose today will determine your ability to scale tomorrow.
 
 Also read: [RAG Architecture for the Enterprise](https://ai-due.com/fr/blog/architecture-rag-retrieval) and our guide on [MLOps pipelines](https://ai-due.com/fr/blog/architecture-mlops-pipeline). Also discover [generative AI and its architectures](https://ai-due.com/fr/blog/ia-generative-architecture).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 ## Articles similaires
 

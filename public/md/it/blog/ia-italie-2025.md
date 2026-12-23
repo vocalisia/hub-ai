@@ -168,11 +168,11 @@ La combinazione unica di **creativita, saper fare industriale e patrimonio cultu
 
 - Per approfondire, consultate [IA e Fintech](https://ai-due.com/fr/blog/ia-fintech-banque)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 [Retour au blog](https://ai-due.com/it/blog)
 

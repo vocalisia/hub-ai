@@ -206,11 +206,11 @@ L'IA non si limita a migliorare la mobilita esistente — ne **reinventa le fond
 
 Leggi anche: [IA e energia sostenibile](https://ai-due.com/fr/blog/ia-energie-climat) e la nostra guida sull'[architettura Edge IA e IoT](https://ai-due.com/fr/blog/architecture-ia-edge-iot).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

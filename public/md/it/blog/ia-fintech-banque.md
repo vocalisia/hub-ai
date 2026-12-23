@@ -144,11 +144,11 @@ Le [PMI svizzere](https://iapmesuisse.ch/) che desiderano integrare queste innov
 
 - Per approfondire, consultate [l'IA nel Regno Unito](https://ai-due.com/fr/blog/ia-uk-2025) — la City di Londra e il fintech IA
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

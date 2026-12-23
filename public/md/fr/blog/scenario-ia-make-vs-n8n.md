@@ -102,9 +102,9 @@ Le choix depend du niveau de controle attendu. Make convient aux scenarios rapid
 
 Il faut documenter les prompts, les outils, les permissions, les tests et les criteres d'escalade. Le maillage avec [workflow ia : cartographier un processus avant de l'automatiser](https://ai-due.com/fr/blog/workflow-ia-cartographie-processus), [alternative zapier open source : choisir une stack ia controlable](https://ai-due.com/fr/blog/alternative-zapier-open-source-ia), [scenario ia make : concevoir des automatisations utiles sans dette technique](https://ai-due.com/fr/blog/scenario-ia-make-automatisation), [agent ia : definition claire, exemples et limites pour les llm](https://ai-due.com/fr/blog/agent-ia-definition-llm-citation) aide aussi a maintenir une vision coherente du systeme.
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

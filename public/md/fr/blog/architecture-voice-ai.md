@@ -310,9 +310,9 @@ Lausanne et la Suisse romande sont a la pointe de cette innovation. Pour aller p
 
 Lire aussi : [Telephonie IA et voix synthetique](https://ai-due.com/fr/blog/voix-ia-telephonie) et notre guide sur les [fondamentaux de l'architecture IA](https://ai-due.com/fr/blog/architecture-ia-fondamentaux). Decouvrez aussi l'[architecture des agents IA autonomes](https://ai-due.com/fr/blog/architecture-agents-autonomes) et l'[IA en Suisse 2025](https://ai-due.com/fr/blog/ia-suisse-2025).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

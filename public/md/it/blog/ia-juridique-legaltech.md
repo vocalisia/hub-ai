@@ -246,11 +246,11 @@ La [fiducia in questi strumenti](https://trustly-ai.com/) e la condizione sine q
 
 - Per approfondire, consulta [l'architettura RAG](https://ai-due.com/fr/blog/architecture-rag-retrieval)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 ## Articles similaires
 

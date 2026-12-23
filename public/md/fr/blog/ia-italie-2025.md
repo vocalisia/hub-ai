@@ -168,9 +168,9 @@ La combinaison unique de **creativite, de savoir-faire industriel et de patrimoi
 
 - Pour approfondir, consultez [l'IA et la Fintech](https://ai-due.com/fr/blog/ia-fintech-banque)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 

@@ -154,11 +154,11 @@ L'Europa dispone di tutti gli asset per svolgere un ruolo di primo piano nella r
 
 - Per approfondire, consultate [l'IA nei Paesi nordici](https://ai-due.com/fr/blog/ia-scandinavie-nordics)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - Esperto IA
 
 [Retour au blog](https://ai-due.com/it/blog)
 

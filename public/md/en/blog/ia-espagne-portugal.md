@@ -156,11 +156,11 @@ The Iberian Peninsula proves that it is never too late to position yourself in t
 
 - To go deeper, check out [AI and digital marketing](https://ai-due.com/fr/blog/ia-marketing-digital)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - AI expert
 
 [Retour au blog](https://ai-due.com/en/blog)
 

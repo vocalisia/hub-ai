@@ -154,11 +154,11 @@ Europa verfuegt ueber alle Voraussetzungen, um eine fuehrende Rolle in der KI-Re
 
 - Vertiefen Sie sich in [KI in den nordischen Laendern](https://ai-due.com/fr/blog/ia-scandinavie-nordics)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 [Retour au blog](https://ai-due.com/de/blog)
 

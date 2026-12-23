@@ -232,11 +232,11 @@ Der Schlussel: KI nutzen, um den Menschen zu **erweitern**, niemals um ihn zu er
 
 - Vertiefen Sie sich in [Bildung und Ausbildung durch KI](https://ai-due.com/fr/blog/ia-education-formation)
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
-Hub AI - Expert IA
+Hub AI - KI-Experte
 
 ## Articles similaires
 

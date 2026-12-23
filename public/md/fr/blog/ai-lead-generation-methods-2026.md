@@ -199,9 +199,9 @@ La bonne nouvelle : vous n'avez pas à tout faire en même temps. Commencez par 
 
 Pour industrialiser l’acquisition, lisez l’[automatisation de la prospection commerciale](https://ai-due.com/fr/blog/ai-sales-prospecting-automation), l’[agent WhatsApp IA](https://ai-due.com/fr/blog/whatsapp-ai-agent-customer-communication) et le [workflow commercial avec HubSpot](https://ai-due.com/fr/blog/agent-ia-hubspot-workflow-commercial).
 
-S
+L
 
-Sebastien
+Laurent Duplat
 
 Hub AI - Expert IA
 
