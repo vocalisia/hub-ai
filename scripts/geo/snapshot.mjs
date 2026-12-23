@@ -82,9 +82,11 @@ async function main() {
       lines.push(`- [${meta.title || url}](${url})${summary} ([md](${site}${mdPath}))`);
     }
   }
+  // Refreshed on every run, like the Markdown mirror: a write-once index silently
+  // goes stale as soon as a page is added, renamed or translated. writeOwned still
+  // refuses a file this script did not generate, so a hand-written one is safe.
   const file = path.join(out, "llms-full.txt");
-  if (existsSync(file)) console.warn(`skip existing ${file}`);
-  else await writeFile(file, `${lines.join("\n")}\n`, "utf8");
+  await writeOwned(file, `${lines.join("\n")}\n\n${MARKER}\n`);
 }
 
 main().catch((error) => {
